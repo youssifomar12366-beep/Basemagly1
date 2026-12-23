@@ -13,9 +13,12 @@ import {
   getLocalizedText,
   setI18nAttribute,
   setI18nText,
-  setLocalizedText,
-  t
+  setLocalizedText
 } from "../i18n/i18n.js";
+import {
+  findSubjectFolderName,
+  getSubjectFolderEntries
+} from "../subject-folders.js";
 
 const resourcePages = new Set([
   "books",
@@ -23,7 +26,9 @@ const resourcePages = new Set([
   "summaries",
   "quizzes",
   "assignments",
-  "exams"
+  "exams",
+  "oral",
+  "practical"
 ]);
 
 const examTypeLabels = {
@@ -58,7 +63,14 @@ function collectResources(catalog, preferences, resourceType) {
       const semesterDefinition = catalog.semesters.find(
         (item) => item.id === semester.id
       );
+      const academicYearId = getAcademicYearLevelId(catalog, year);
       for (const subject of semester.subjects) {
+        const folderName = findSubjectFolderName(
+          catalog.subjectFolders,
+          academicYearId,
+          semester.id,
+          subject
+        );
         for (const resource of subject.resources) {
           if (resource.type === resourceType) {
             entries.push({
@@ -66,7 +78,10 @@ function collectResources(catalog, preferences, resourceType) {
               subject,
               year,
               semester: semesterDefinition,
-              subjectKey: `${year.id}:${semester.id}:${subject.id}`,
+              folderName,
+              subjectKey: folderName
+                ? `${academicYearId}:${semester.id}:${folderName}`
+                : `${year.id}:${semester.id}:${subject.id}`,
               resourceKey: `${year.id}:${semester.id}:${subject.id}:${resource.id}`
             });
           }
@@ -112,28 +127,49 @@ function createSelectField(container, labelKey, id, options, placeholderKey, sel
   return select;
 }
 
-function addSubjectOptions(select, entries, selectedValue) {
-  const subjects = new Map();
-  for (const entry of entries) {
-    subjects.set(entry.subjectKey, {
-      id: entry.subjectKey,
-      label: getBilingualTranslation("academic.subjectContext", {
-        subject: entry.subject.name,
-        year: entry.year.name,
-        semester: entry.semester.name
-      })
-    });
+function addSubjectOptions(select, catalog, preferences, selectedValue) {
+  const academicYearId = preferences.academicYearId;
+  const semesterId = preferences.semesterId;
+  const hasSpecificYear = !isAllAcademicYears(academicYearId);
+  const subjects =
+    hasSpecificYear && semesterId
+      ? getSubjectFolderEntries(
+          catalog.subjectFolders,
+          academicYearId,
+          semesterId
+        )
+      : [];
+
+  select.replaceChildren();
+  if (!hasSpecificYear || !semesterId) {
+    const prompt = new Option("", "");
+    setI18nText(prompt, "academic.selectYearAndTerm");
+    prompt.disabled = true;
+    select.add(prompt);
+    select.value = "";
+    return;
+  }
+
+  if (subjects.length === 0) {
+    const empty = new Option("", "");
+    setI18nText(empty, "academic.noSubjectsAvailable");
+    empty.disabled = true;
+    select.add(empty);
+    select.value = "";
+    return;
   }
 
   const allSubjects = new Option("", "");
   setI18nText(allSubjects, "common.allSubjects");
-  select.replaceChildren(allSubjects);
-  for (const subject of subjects.values()) {
-    const option = new Option("", subject.id);
-    setLocalizedText(option, subject.label);
+  select.add(allSubjects);
+  for (const subject of subjects) {
+    const option = new Option(subject.name, subject.id);
+    option.dataset.folderPath = subject.folderPath;
     select.add(option);
   }
-  select.value = subjects.has(selectedValue) ? selectedValue : "";
+  select.value = subjects.some((subject) => subject.id === selectedValue)
+    ? selectedValue
+    : "";
 }
 
 function matchesSearch(entry, query) {
@@ -142,23 +178,9 @@ function matchesSearch(entry, query) {
   }
 
   const searchableText = [
-    getLocalizedText(entry.resource.title, "ar"),
-    getLocalizedText(entry.resource.title, "en"),
-    getLocalizedText(entry.resource.description, "ar"),
-    getLocalizedText(entry.resource.description, "en"),
+    entry.folderName,
     getLocalizedText(entry.subject.name, "ar"),
-    getLocalizedText(entry.subject.name, "en"),
-    getLocalizedText(entry.year.name, "ar"),
-    getLocalizedText(entry.year.name, "en"),
-    getLocalizedText(entry.semester.name, "ar"),
-    getLocalizedText(entry.semester.name, "en"),
-    entry.resource.examYear,
-    examTypeLabels[entry.resource.examType]
-      ? t(examTypeLabels[entry.resource.examType], {}, "ar")
-      : "",
-    examTypeLabels[entry.resource.examType]
-      ? t(examTypeLabels[entry.resource.examType], {}, "en")
-      : ""
+    getLocalizedText(entry.subject.name, "en")
   ]
     .filter(Boolean)
     .join(" ")
@@ -173,6 +195,15 @@ function appendResourceFileActions(card, entry, isExam, isPreviewOpen, previewId
   }
 
   const actions = createElement("div", "resource-card__actions");
+  const openLink = setI18nText(
+    createElement("a", "button button--secondary"),
+    "common.openFile"
+  );
+  openLink.href = entry.resource.file;
+  openLink.target = "_blank";
+  openLink.rel = "noopener";
+  actions.append(openLink);
+
   if (isExam) {
     const previewButton = setI18nText(
       createElement("button", "button button--secondary resource-preview-button"),
@@ -184,15 +215,6 @@ function appendResourceFileActions(card, entry, isExam, isPreviewOpen, previewId
     previewButton.setAttribute("data-resource-key", entry.resourceKey);
     previewButton.addEventListener("click", onTogglePreview);
     actions.append(previewButton);
-  } else {
-    const openLink = setI18nText(
-      createElement("a", "button button--secondary"),
-      "common.openFile"
-    );
-    openLink.href = entry.resource.file;
-    openLink.target = "_blank";
-    openLink.rel = "noopener";
-    actions.append(openLink);
   }
 
   const downloadLink = setI18nText(
@@ -339,7 +361,7 @@ function renderResourcePage(
   const searchField = createElement("div", "field");
   const searchLabel = setI18nText(
     createElement("label", "field__label"),
-    "common.searchResource"
+    "common.searchSubject"
   );
   const searchInput = createElement("input", "input");
   searchInput.id = "resource-search";
@@ -397,17 +419,12 @@ function renderResourcePage(
 
   function refreshSubjectOptions() {
     const previousValue = subjectSelect.value;
-    let entries = getCurrentResources();
-    if (isExam) {
-      const examYear = examYearSelect.value;
-      const examType = examTypeSelect.value;
-      entries = entries.filter(
-        (entry) =>
-          (!examYear || entry.resource.examYear === examYear) &&
-          (!examType || entry.resource.examType === examType)
-      );
-    }
-    addSubjectOptions(subjectSelect, entries, previousValue);
+    addSubjectOptions(
+      subjectSelect,
+      catalog,
+      currentPreferences,
+      previousValue
+    );
   }
 
   function refreshExamYearOptions() {

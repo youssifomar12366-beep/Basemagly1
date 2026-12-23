@@ -20,6 +20,19 @@ Each test must have a non-empty `id` that is unique within its subject, a
 least two options with unique IDs. The correct option ID must match one of the
 question's options. Explanations are optional.
 
+The subject picker uses `files/subjects.json` as its folder index. Its year and
+term keys match the directories under `files/`, and each string in a term's
+array is the exact subject-directory name. When adding or removing a subject
+folder, update this index; the browser cannot enumerate project directories.
+The interface builds each subject's folder path from these keys and its name.
+To associate a catalog subject with its folder, use the exact folder name as
+its ID or localized name, or use its relative folder path as its ID.
+
+Resource files are indexed in the existing college `catalog.json`. Books,
+lectures, summaries, quizzes, assignments, oral, and practical resources use
+their matching resource types. Final and midterm files use `type: "exam"` with
+`examType` and `examYear`; the exam page filters those two kinds separately.
+
 ```json
 {
   "tests": [

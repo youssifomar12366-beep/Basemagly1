@@ -19,7 +19,9 @@ const resourceRoutes = {
   summary: "summaries",
   quiz: "quizzes",
   assignment: "assignments",
-  exam: "exams"
+  exam: "exams",
+  oral: "oral",
+  practical: "practical"
 };
 
 const quickAccessDescriptions = {

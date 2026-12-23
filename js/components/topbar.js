@@ -1,10 +1,15 @@
 import { createLanguageSelector } from "./language-selector.js";
 import {
-  getLocalizedText,
+  getBilingualTranslation,
   setI18nAttribute,
   setI18nText,
   setLocalizedText
 } from "../i18n/i18n.js";
+import { getAcademicYearLevelId } from "../academic-years.js";
+import {
+  findSubjectFolderName,
+  getSubjectFolderEntries
+} from "../subject-folders.js";
 
 const resourceRoutes = {
   book: "books",
@@ -12,7 +17,9 @@ const resourceRoutes = {
   summary: "summaries",
   quiz: "quizzes",
   assignment: "assignments",
-  exam: "exams"
+  exam: "exams",
+  oral: "oral",
+  practical: "practical"
 };
 
 function createElement(tagName, className, text) {
@@ -27,20 +34,44 @@ function createElement(tagName, className, text) {
 }
 
 function collectSearchEntries(catalog) {
-  const entries = [];
-  for (const year of catalog.academicYears) {
-    for (const semester of year.semesters) {
-      for (const subject of semester.subjects) {
-        for (const resource of subject.resources) {
-          const route = resourceRoutes[resource.type];
-          if (route) {
-            entries.push({ resource, subject, route });
-          }
-        }
-      }
-    }
-  }
-  return entries;
+  return getSubjectFolderEntries(catalog.subjectFolders).map((entry) => {
+    const year = catalog.academicYears.find(
+      (item) => getAcademicYearLevelId(catalog, item) === entry.yearId
+    );
+    const semester = catalog.semesters.find(
+      (item) => item.id === entry.semesterId
+    );
+    const subject = year?.semesters
+      .find((item) => item.id === entry.semesterId)
+      ?.subjects.find(
+        (item) =>
+          findSubjectFolderName(
+            catalog.subjectFolders,
+            entry.yearId,
+            entry.semesterId,
+            item
+          ) === entry.name
+      );
+    const resourceRoute = subject?.resources
+      .map((resource) => resourceRoutes[resource.type])
+      .find(Boolean);
+    const yearName =
+      year?.name ?? getBilingualTranslation(`academic.${entry.yearId}`);
+    const semesterName =
+      semester?.name ??
+      getBilingualTranslation(
+        entry.semesterId === "first" ? "academic.firstTerm" : "academic.secondTerm"
+      );
+
+    return {
+      ...entry,
+      route: resourceRoute || "books",
+      context: getBilingualTranslation("academic.yearSemester", {
+        year: yearName,
+        semester: semesterName
+      })
+    };
+  });
 }
 
 export function createTopbar(catalog, studentName, filters) {
@@ -55,7 +86,7 @@ export function createTopbar(catalog, studentName, filters) {
   input.setAttribute("aria-autocomplete", "list");
   input.setAttribute("aria-expanded", "false");
   input.setAttribute("aria-controls", "global-search-results");
-  setI18nAttribute(input, "aria-label", "common.searchResource");
+  setI18nAttribute(input, "aria-label", "common.searchSubject");
   setI18nAttribute(input, "placeholder", "common.searchPlaceholder");
 
   const results = createElement("div", "topbar-search__results");
@@ -85,7 +116,7 @@ export function createTopbar(catalog, studentName, filters) {
     input.setAttribute("aria-expanded", "false");
   };
 
-  input.addEventListener("input", () => {
+  const renderResults = () => {
     const query = input.value.trim().toLocaleLowerCase();
     results.replaceChildren();
     if (!query) {
@@ -93,18 +124,13 @@ export function createTopbar(catalog, studentName, filters) {
       return;
     }
 
-    const matches = entries.filter(({ resource, subject }) =>
-      [
-        getLocalizedText(resource.title, "ar"),
-        getLocalizedText(resource.title, "en"),
-        getLocalizedText(resource.description, "ar"),
-        getLocalizedText(resource.description, "en"),
-        getLocalizedText(subject.name, "ar"),
-        getLocalizedText(subject.name, "en")
-      ]
-        .join(" ")
-        .toLocaleLowerCase()
-        .includes(query)
+    const yearId = filters?.querySelector("#academic-year-filter")?.value;
+    const semesterId = filters?.querySelector("#semester-filter")?.value;
+    const matches = entries.filter(
+      (entry) =>
+        (!yearId || yearId === "all" || entry.yearId === yearId) &&
+        (!semesterId || entry.semesterId === semesterId) &&
+        entry.name.toLocaleLowerCase().includes(query)
     );
 
     if (matches.length === 0) {
@@ -112,16 +138,16 @@ export function createTopbar(catalog, studentName, filters) {
         setI18nText(createElement("p", "topbar-search__empty"), "common.noMatches")
       );
     } else {
-      for (const { resource, subject, route } of matches.slice(0, 7)) {
+      for (const entry of matches.slice(0, 7)) {
         const link = createElement("a", "topbar-search__result");
-        const searchTerm = encodeURIComponent(getLocalizedText(resource.title));
-        link.href = `#/${route}?q=${searchTerm}`;
+        const searchTerm = encodeURIComponent(entry.name);
+        link.href = `#/${entry.route}?q=${searchTerm}`;
         link.setAttribute("role", "option");
         link.append(
-          setLocalizedText(createElement("span"), resource.title),
+          setLocalizedText(createElement("span"), entry.name),
           setLocalizedText(
             createElement("span", "topbar-search__result-meta"),
-            subject.name
+            entry.context
           )
         );
         link.addEventListener("click", closeResults);
@@ -131,7 +157,12 @@ export function createTopbar(catalog, studentName, filters) {
 
     results.hidden = false;
     input.setAttribute("aria-expanded", "true");
-  });
+  };
+
+  input.addEventListener("input", renderResults);
+  filters
+    ?.querySelectorAll("#academic-year-filter, #semester-filter")
+    .forEach((filter) => filter.addEventListener("change", renderResults));
 
   input.addEventListener("keydown", (event) => {
     if (event.key === "Escape") {

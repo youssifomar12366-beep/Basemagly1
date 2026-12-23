@@ -1,0 +1,48 @@
+.language-switcher {
+  flex: 0 0 auto;
+  color: var(--color-secondary);
+}
+
+.language-switcher:hover {
+  border-color: var(--color-border);
+  background: rgb(255 255 255 / 4%);
+}
+
+.language-switcher {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 0.3rem;
+  padding: 0.3rem 0.45rem;
+  border: 1px solid transparent;
+  border-radius: var(--radius-small);
+  background: transparent;
+  color: var(--color-primary);
+  cursor: pointer;
+  transition: background-color 160ms ease, border-color 160ms ease;
+}
+
+.language-switcher:hover {
+  border-color: var(--color-border);
+  background: var(--color-surface-soft);
+}
+
+.language-switcher:focus-visible {
+  outline: 2px solid var(--color-focus);
+  outline-offset: 2px;
+}
+
+.language-switcher svg {
+  width: 1.15rem;
+  height: 1.15rem;
+  fill: none;
+  stroke: currentColor;
+  stroke-linecap: round;
+  stroke-linejoin: round;
+  stroke-width: 1.7;
+}
+
+.language-switcher__shortcut {
+  font-size: 0.75rem;
+  font-weight: 700;
+}

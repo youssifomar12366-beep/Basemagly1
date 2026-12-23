@@ -7,7 +7,9 @@ export const navigationGroups = [
       { id: "summaries", labelKey: "navigation.summaries", resourceType: "summary", quickAccess: true },
       { id: "quizzes", labelKey: "navigation.quizzes", resourceType: "quiz", quickAccess: true },
       { id: "assignments", labelKey: "navigation.assignments", resourceType: "assignment", quickAccess: true },
-      { id: "exams", labelKey: "navigation.exams", resourceType: "exam", quickAccess: true }
+      { id: "exams", labelKey: "navigation.exams", resourceType: "exam", quickAccess: true },
+      { id: "oral", labelKey: "navigation.oral", resourceType: "oral" },
+      { id: "practical", labelKey: "navigation.practical", resourceType: "practical" }
     ]
   },
   {

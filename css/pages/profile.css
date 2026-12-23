@@ -1,0 +1,31 @@
+.profile-panel {
+  display: grid;
+  max-width: 46rem;
+  gap: 1.5rem;
+  padding: clamp(1.25rem, 4vw, 2rem);
+}
+
+.profile-panel__details {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(min(100%, 12rem), 1fr));
+  gap: 0.9rem;
+}
+
+.profile-panel__item {
+  display: grid;
+  gap: 0.3rem;
+  padding: 1rem;
+  border: 1px solid var(--color-border);
+  border-radius: var(--radius-medium);
+  background: rgb(255 255 255 / 2%);
+}
+
+.profile-panel__label {
+  color: var(--color-text-muted);
+  font-size: var(--font-size-small);
+}
+
+.profile-panel__value {
+  color: var(--color-text);
+  font-weight: 600;
+}

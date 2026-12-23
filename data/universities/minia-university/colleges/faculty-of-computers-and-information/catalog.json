@@ -17,5 +17,3606 @@
       }
     }
   ],
-  "academicYears": []
+  "academicYears": [
+    {
+      "id": "first",
+      "name": {
+        "ar": "الفرقة الأولى",
+        "en": "First Year"
+      },
+      "semesters": [
+        {
+          "id": "first",
+          "subjects": [
+            {
+              "id": "logic-gates",
+              "name": {
+                "ar": "Logic Gates"
+              },
+              "resources": [
+                {
+                  "id": "logic-gates-midterm-test",
+                  "type": "exam",
+                  "title": {
+                    "ar": "اختبار منتصف الفصل (تجريبي)",
+                    "en": "Midterm practice test"
+                  },
+                  "examYear": "2025",
+                  "examType": "midterm",
+                  "file": "./data/files/first/term1/Logic%20Gates/midterm/logic-gates-midterm-test.pdf"
+                },
+                {
+                  "id": "logic-gates-book",
+                  "type": "book",
+                  "title": {
+                    "ar": "كتاب تجريبي",
+                    "en": "Test book"
+                  },
+                  "file": "./data/files/first/term1/Logic%20Gates/books/logic-gates-book.pdf"
+                },
+                {
+                  "id": "logic-gates-lecture",
+                  "type": "lecture-slide",
+                  "title": {
+                    "ar": "محاضرة تجريبية",
+                    "en": "Test lecture"
+                  },
+                  "file": "./data/files/first/term1/Logic%20Gates/lectures/logic-gates-lecture.pdf"
+                },
+                {
+                  "id": "logic-gates-summary",
+                  "type": "summary",
+                  "title": {
+                    "ar": "ملخص تجريبي",
+                    "en": "Test summary"
+                  },
+                  "file": "./data/files/first/term1/Logic%20Gates/summaries/logic-gates-summary.pdf"
+                },
+                {
+                  "id": "logic-gates-quiz",
+                  "type": "quiz",
+                  "title": {
+                    "ar": "كويز تجريبي",
+                    "en": "Test quiz"
+                  },
+                  "file": "./data/files/first/term1/Logic%20Gates/quizzes/logic-gates-quiz.pdf"
+                },
+                {
+                  "id": "logic-gates-assignment",
+                  "type": "assignment",
+                  "title": {
+                    "ar": "واجب تجريبي",
+                    "en": "Test assignment"
+                  },
+                  "file": "./data/files/first/term1/Logic%20Gates/assignments/logic-gates-assignment.pdf"
+                },
+                {
+                  "id": "logic-gates-oral",
+                  "type": "oral",
+                  "title": {
+                    "ar": "اختبار شفهي تجريبي",
+                    "en": "Oral practice test"
+                  },
+                  "file": "./data/files/first/term1/Logic%20Gates/oral/logic-gates-oral.pdf"
+                },
+                {
+                  "id": "logic-gates-practical",
+                  "type": "practical",
+                  "title": {
+                    "ar": "اختبار عملي تجريبي",
+                    "en": "Practical practice test"
+                  },
+                  "file": "./data/files/first/term1/Logic%20Gates/practical/logic-gates-practical.pdf"
+                },
+                {
+                  "id": "logic-gates-final-2025",
+                  "type": "exam",
+                  "title": {
+                    "ar": "امتحان نهائي تجريبي 2025",
+                    "en": "Final practice exam 2025"
+                  },
+                  "examYear": "2025",
+                  "examType": "final",
+                  "file": "./data/files/first/term1/Logic%20Gates/final/logic-gates-final-2025.pdf"
+                },
+                {
+                  "id": "logic-gates-final-2024",
+                  "type": "exam",
+                  "title": {
+                    "ar": "امتحان نهائي تجريبي 2024",
+                    "en": "Final practice exam 2024"
+                  },
+                  "examYear": "2024",
+                  "examType": "final",
+                  "file": "./data/files/first/term1/Logic%20Gates/final/logic-gates-final-2024.pdf"
+                },
+                {
+                  "id": "logic-gates-midterm-2025",
+                  "type": "exam",
+                  "title": {
+                    "ar": "اختبار منتصف الفصل التجريبي 2025",
+                    "en": "Midterm practice test 2025"
+                  },
+                  "examYear": "2025",
+                  "examType": "midterm",
+                  "file": "./data/files/first/term1/Logic%20Gates/midterm/logic-gates-midterm-2025.pdf"
+                },
+                {
+                  "id": "logic-gates-midterm-2024",
+                  "type": "exam",
+                  "title": {
+                    "ar": "اختبار منتصف الفصل التجريبي 2024",
+                    "en": "Midterm practice test 2024"
+                  },
+                  "examYear": "2024",
+                  "examType": "midterm",
+                  "file": "./data/files/first/term1/Logic%20Gates/midterm/logic-gates-midterm-2024.pdf"
+                }
+              ]
+            },
+            {
+              "id": "it",
+              "name": {
+                "ar": "IT"
+              },
+              "resources": [
+                {
+                  "id": "it-midterm-test",
+                  "type": "exam",
+                  "title": {
+                    "ar": "اختبار منتصف الفصل (تجريبي)",
+                    "en": "Midterm practice test"
+                  },
+                  "examYear": "2025",
+                  "examType": "midterm",
+                  "file": "./data/files/first/term1/IT/midterm/it-midterm-test.pdf"
+                },
+                {
+                  "id": "it-book",
+                  "type": "book",
+                  "title": {
+                    "ar": "كتاب تجريبي",
+                    "en": "Test book"
+                  },
+                  "file": "./data/files/first/term1/IT/books/it-book.pdf"
+                },
+                {
+                  "id": "it-lecture",
+                  "type": "lecture-slide",
+                  "title": {
+                    "ar": "محاضرة تجريبية",
+                    "en": "Test lecture"
+                  },
+                  "file": "./data/files/first/term1/IT/lectures/it-lecture.pdf"
+                },
+                {
+                  "id": "it-summary",
+                  "type": "summary",
+                  "title": {
+                    "ar": "ملخص تجريبي",
+                    "en": "Test summary"
+                  },
+                  "file": "./data/files/first/term1/IT/summaries/it-summary.pdf"
+                },
+                {
+                  "id": "it-quiz",
+                  "type": "quiz",
+                  "title": {
+                    "ar": "كويز تجريبي",
+                    "en": "Test quiz"
+                  },
+                  "file": "./data/files/first/term1/IT/quizzes/it-quiz.pdf"
+                },
+                {
+                  "id": "it-assignment",
+                  "type": "assignment",
+                  "title": {
+                    "ar": "واجب تجريبي",
+                    "en": "Test assignment"
+                  },
+                  "file": "./data/files/first/term1/IT/assignments/it-assignment.pdf"
+                },
+                {
+                  "id": "it-oral",
+                  "type": "oral",
+                  "title": {
+                    "ar": "اختبار شفهي تجريبي",
+                    "en": "Oral practice test"
+                  },
+                  "file": "./data/files/first/term1/IT/oral/it-oral.pdf"
+                },
+                {
+                  "id": "it-practical",
+                  "type": "practical",
+                  "title": {
+                    "ar": "اختبار عملي تجريبي",
+                    "en": "Practical practice test"
+                  },
+                  "file": "./data/files/first/term1/IT/practical/it-practical.pdf"
+                },
+                {
+                  "id": "it-final-2025",
+                  "type": "exam",
+                  "title": {
+                    "ar": "امتحان نهائي تجريبي 2025",
+                    "en": "Final practice exam 2025"
+                  },
+                  "examYear": "2025",
+                  "examType": "final",
+                  "file": "./data/files/first/term1/IT/final/it-final-2025.pdf"
+                },
+                {
+                  "id": "it-final-2024",
+                  "type": "exam",
+                  "title": {
+                    "ar": "امتحان نهائي تجريبي 2024",
+                    "en": "Final practice exam 2024"
+                  },
+                  "examYear": "2024",
+                  "examType": "final",
+                  "file": "./data/files/first/term1/IT/final/it-final-2024.pdf"
+                },
+                {
+                  "id": "it-midterm-2025",
+                  "type": "exam",
+                  "title": {
+                    "ar": "اختبار منتصف الفصل التجريبي 2025",
+                    "en": "Midterm practice test 2025"
+                  },
+                  "examYear": "2025",
+                  "examType": "midterm",
+                  "file": "./data/files/first/term1/IT/midterm/it-midterm-2025.pdf"
+                },
+                {
+                  "id": "it-midterm-2024",
+                  "type": "exam",
+                  "title": {
+                    "ar": "اختبار منتصف الفصل التجريبي 2024",
+                    "en": "Midterm practice test 2024"
+                  },
+                  "examYear": "2024",
+                  "examType": "midterm",
+                  "file": "./data/files/first/term1/IT/midterm/it-midterm-2024.pdf"
+                }
+              ]
+            },
+            {
+              "id": "physics",
+              "name": {
+                "ar": "Physics"
+              },
+              "resources": [
+                {
+                  "id": "physics-midterm-test",
+                  "type": "exam",
+                  "title": {
+                    "ar": "اختبار منتصف الفصل (تجريبي)",
+                    "en": "Midterm practice test"
+                  },
+                  "examYear": "2025",
+                  "examType": "midterm",
+                  "file": "./data/files/first/term1/Physics/midterm/physics-midterm-test.pdf"
+                },
+                {
+                  "id": "physics-book",
+                  "type": "book",
+                  "title": {
+                    "ar": "كتاب تجريبي",
+                    "en": "Test book"
+                  },
+                  "file": "./data/files/first/term1/Physics/books/physics-book.pdf"
+                },
+                {
+                  "id": "physics-lecture",
+                  "type": "lecture-slide",
+                  "title": {
+                    "ar": "محاضرة تجريبية",
+                    "en": "Test lecture"
+                  },
+                  "file": "./data/files/first/term1/Physics/lectures/physics-lecture.pdf"
+                },
+                {
+                  "id": "physics-summary",
+                  "type": "summary",
+                  "title": {
+                    "ar": "ملخص تجريبي",
+                    "en": "Test summary"
+                  },
+                  "file": "./data/files/first/term1/Physics/summaries/physics-summary.pdf"
+                },
+                {
+                  "id": "physics-quiz",
+                  "type": "quiz",
+                  "title": {
+                    "ar": "كويز تجريبي",
+                    "en": "Test quiz"
+                  },
+                  "file": "./data/files/first/term1/Physics/quizzes/physics-quiz.pdf"
+                },
+                {
+                  "id": "physics-assignment",
+                  "type": "assignment",
+                  "title": {
+                    "ar": "واجب تجريبي",
+                    "en": "Test assignment"
+                  },
+                  "file": "./data/files/first/term1/Physics/assignments/physics-assignment.pdf"
+                },
+                {
+                  "id": "physics-oral",
+                  "type": "oral",
+                  "title": {
+                    "ar": "اختبار شفهي تجريبي",
+                    "en": "Oral practice test"
+                  },
+                  "file": "./data/files/first/term1/Physics/oral/physics-oral.pdf"
+                },
+                {
+                  "id": "physics-practical",
+                  "type": "practical",
+                  "title": {
+                    "ar": "اختبار عملي تجريبي",
+                    "en": "Practical practice test"
+                  },
+                  "file": "./data/files/first/term1/Physics/practical/physics-practical.pdf"
+                },
+                {
+                  "id": "physics-final-2025",
+                  "type": "exam",
+                  "title": {
+                    "ar": "امتحان نهائي تجريبي 2025",
+                    "en": "Final practice exam 2025"
+                  },
+                  "examYear": "2025",
+                  "examType": "final",
+                  "file": "./data/files/first/term1/Physics/final/physics-final-2025.pdf"
+                },
+                {
+                  "id": "physics-final-2024",
+                  "type": "exam",
+                  "title": {
+                    "ar": "امتحان نهائي تجريبي 2024",
+                    "en": "Final practice exam 2024"
+                  },
+                  "examYear": "2024",
+                  "examType": "final",
+                  "file": "./data/files/first/term1/Physics/final/physics-final-2024.pdf"
+                },
+                {
+                  "id": "physics-midterm-2025",
+                  "type": "exam",
+                  "title": {
+                    "ar": "اختبار منتصف الفصل التجريبي 2025",
+                    "en": "Midterm practice test 2025"
+                  },
+                  "examYear": "2025",
+                  "examType": "midterm",
+                  "file": "./data/files/first/term1/Physics/midterm/physics-midterm-2025.pdf"
+                },
+                {
+                  "id": "physics-midterm-2024",
+                  "type": "exam",
+                  "title": {
+                    "ar": "اختبار منتصف الفصل التجريبي 2024",
+                    "en": "Midterm practice test 2024"
+                  },
+                  "examYear": "2024",
+                  "examType": "midterm",
+                  "file": "./data/files/first/term1/Physics/midterm/physics-midterm-2024.pdf"
+                }
+              ]
+            },
+            {
+              "id": "math-1",
+              "name": {
+                "ar": "Math 1"
+              },
+              "resources": [
+                {
+                  "id": "math-1-midterm-test",
+                  "type": "exam",
+                  "title": {
+                    "ar": "اختبار منتصف الفصل (تجريبي)",
+                    "en": "Midterm practice test"
+                  },
+                  "examYear": "2025",
+                  "examType": "midterm",
+                  "file": "./data/files/first/term1/Math%201/midterm/math-1-midterm-test.pdf"
+                },
+                {
+                  "id": "math-1-book",
+                  "type": "book",
+                  "title": {
+                    "ar": "كتاب تجريبي",
+                    "en": "Test book"
+                  },
+                  "file": "./data/files/first/term1/Math%201/books/math-1-book.pdf"
+                },
+                {
+                  "id": "math-1-lecture",
+                  "type": "lecture-slide",
+                  "title": {
+                    "ar": "محاضرة تجريبية",
+                    "en": "Test lecture"
+                  },
+                  "file": "./data/files/first/term1/Math%201/lectures/math-1-lecture.pdf"
+                },
+                {
+                  "id": "math-1-summary",
+                  "type": "summary",
+                  "title": {
+                    "ar": "ملخص تجريبي",
+                    "en": "Test summary"
+                  },
+                  "file": "./data/files/first/term1/Math%201/summaries/math-1-summary.pdf"
+                },
+                {
+                  "id": "math-1-quiz",
+                  "type": "quiz",
+                  "title": {
+                    "ar": "كويز تجريبي",
+                    "en": "Test quiz"
+                  },
+                  "file": "./data/files/first/term1/Math%201/quizzes/math-1-quiz.pdf"
+                },
+                {
+                  "id": "math-1-assignment",
+                  "type": "assignment",
+                  "title": {
+                    "ar": "واجب تجريبي",
+                    "en": "Test assignment"
+                  },
+                  "file": "./data/files/first/term1/Math%201/assignments/math-1-assignment.pdf"
+                },
+                {
+                  "id": "math-1-oral",
+                  "type": "oral",
+                  "title": {
+                    "ar": "اختبار شفهي تجريبي",
+                    "en": "Oral practice test"
+                  },
+                  "file": "./data/files/first/term1/Math%201/oral/math-1-oral.pdf"
+                },
+                {
+                  "id": "math-1-practical",
+                  "type": "practical",
+                  "title": {
+                    "ar": "اختبار عملي تجريبي",
+                    "en": "Practical practice test"
+                  },
+                  "file": "./data/files/first/term1/Math%201/practical/math-1-practical.pdf"
+                },
+                {
+                  "id": "math-1-final-2025",
+                  "type": "exam",
+                  "title": {
+                    "ar": "امتحان نهائي تجريبي 2025",
+                    "en": "Final practice exam 2025"
+                  },
+                  "examYear": "2025",
+                  "examType": "final",
+                  "file": "./data/files/first/term1/Math%201/final/math-1-final-2025.pdf"
+                },
+                {
+                  "id": "math-1-final-2024",
+                  "type": "exam",
+                  "title": {
+                    "ar": "امتحان نهائي تجريبي 2024",
+                    "en": "Final practice exam 2024"
+                  },
+                  "examYear": "2024",
+                  "examType": "final",
+                  "file": "./data/files/first/term1/Math%201/final/math-1-final-2024.pdf"
+                },
+                {
+                  "id": "math-1-midterm-2025",
+                  "type": "exam",
+                  "title": {
+                    "ar": "اختبار منتصف الفصل التجريبي 2025",
+                    "en": "Midterm practice test 2025"
+                  },
+                  "examYear": "2025",
+                  "examType": "midterm",
+                  "file": "./data/files/first/term1/Math%201/midterm/math-1-midterm-2025.pdf"
+                },
+                {
+                  "id": "math-1-midterm-2024",
+                  "type": "exam",
+                  "title": {
+                    "ar": "اختبار منتصف الفصل التجريبي 2024",
+                    "en": "Midterm practice test 2024"
+                  },
+                  "examYear": "2024",
+                  "examType": "midterm",
+                  "file": "./data/files/first/term1/Math%201/midterm/math-1-midterm-2024.pdf"
+                }
+              ]
+            },
+            {
+              "id": "social-context",
+              "name": {
+                "ar": "سياق اجتماعي"
+              },
+              "resources": [
+                {
+                  "id": "social-context-midterm-test",
+                  "type": "exam",
+                  "title": {
+                    "ar": "اختبار منتصف الفصل (تجريبي)",
+                    "en": "Midterm practice test"
+                  },
+                  "examYear": "2025",
+                  "examType": "midterm",
+                  "file": "./data/files/first/term1/%D8%B3%D9%8A%D8%A7%D9%82%20%D8%A7%D8%AC%D8%AA%D9%85%D8%A7%D8%B9%D9%8A/midterm/social-context-midterm-test.pdf"
+                },
+                {
+                  "id": "social-context-book",
+                  "type": "book",
+                  "title": {
+                    "ar": "كتاب تجريبي",
+                    "en": "Test book"
+                  },
+                  "file": "./data/files/first/term1/%D8%B3%D9%8A%D8%A7%D9%82%20%D8%A7%D8%AC%D8%AA%D9%85%D8%A7%D8%B9%D9%8A/books/social-context-book.pdf"
+                },
+                {
+                  "id": "social-context-lecture",
+                  "type": "lecture-slide",
+                  "title": {
+                    "ar": "محاضرة تجريبية",
+                    "en": "Test lecture"
+                  },
+                  "file": "./data/files/first/term1/%D8%B3%D9%8A%D8%A7%D9%82%20%D8%A7%D8%AC%D8%AA%D9%85%D8%A7%D8%B9%D9%8A/lectures/social-context-lecture.pdf"
+                },
+                {
+                  "id": "social-context-summary",
+                  "type": "summary",
+                  "title": {
+                    "ar": "ملخص تجريبي",
+                    "en": "Test summary"
+                  },
+                  "file": "./data/files/first/term1/%D8%B3%D9%8A%D8%A7%D9%82%20%D8%A7%D8%AC%D8%AA%D9%85%D8%A7%D8%B9%D9%8A/summaries/social-context-summary.pdf"
+                },
+                {
+                  "id": "social-context-quiz",
+                  "type": "quiz",
+                  "title": {
+                    "ar": "كويز تجريبي",
+                    "en": "Test quiz"
+                  },
+                  "file": "./data/files/first/term1/%D8%B3%D9%8A%D8%A7%D9%82%20%D8%A7%D8%AC%D8%AA%D9%85%D8%A7%D8%B9%D9%8A/quizzes/social-context-quiz.pdf"
+                },
+                {
+                  "id": "social-context-assignment",
+                  "type": "assignment",
+                  "title": {
+                    "ar": "واجب تجريبي",
+                    "en": "Test assignment"
+                  },
+                  "file": "./data/files/first/term1/%D8%B3%D9%8A%D8%A7%D9%82%20%D8%A7%D8%AC%D8%AA%D9%85%D8%A7%D8%B9%D9%8A/assignments/social-context-assignment.pdf"
+                },
+                {
+                  "id": "social-context-oral",
+                  "type": "oral",
+                  "title": {
+                    "ar": "اختبار شفهي تجريبي",
+                    "en": "Oral practice test"
+                  },
+                  "file": "./data/files/first/term1/%D8%B3%D9%8A%D8%A7%D9%82%20%D8%A7%D8%AC%D8%AA%D9%85%D8%A7%D8%B9%D9%8A/oral/social-context-oral.pdf"
+                },
+                {
+                  "id": "social-context-practical",
+                  "type": "practical",
+                  "title": {
+                    "ar": "اختبار عملي تجريبي",
+                    "en": "Practical practice test"
+                  },
+                  "file": "./data/files/first/term1/%D8%B3%D9%8A%D8%A7%D9%82%20%D8%A7%D8%AC%D8%AA%D9%85%D8%A7%D8%B9%D9%8A/practical/social-context-practical.pdf"
+                },
+                {
+                  "id": "social-context-final-2025",
+                  "type": "exam",
+                  "title": {
+                    "ar": "امتحان نهائي تجريبي 2025",
+                    "en": "Final practice exam 2025"
+                  },
+                  "examYear": "2025",
+                  "examType": "final",
+                  "file": "./data/files/first/term1/%D8%B3%D9%8A%D8%A7%D9%82%20%D8%A7%D8%AC%D8%AA%D9%85%D8%A7%D8%B9%D9%8A/final/social-context-final-2025.pdf"
+                },
+                {
+                  "id": "social-context-final-2024",
+                  "type": "exam",
+                  "title": {
+                    "ar": "امتحان نهائي تجريبي 2024",
+                    "en": "Final practice exam 2024"
+                  },
+                  "examYear": "2024",
+                  "examType": "final",
+                  "file": "./data/files/first/term1/%D8%B3%D9%8A%D8%A7%D9%82%20%D8%A7%D8%AC%D8%AA%D9%85%D8%A7%D8%B9%D9%8A/final/social-context-final-2024.pdf"
+                },
+                {
+                  "id": "social-context-midterm-2025",
+                  "type": "exam",
+                  "title": {
+                    "ar": "اختبار منتصف الفصل التجريبي 2025",
+                    "en": "Midterm practice test 2025"
+                  },
+                  "examYear": "2025",
+                  "examType": "midterm",
+                  "file": "./data/files/first/term1/%D8%B3%D9%8A%D8%A7%D9%82%20%D8%A7%D8%AC%D8%AA%D9%85%D8%A7%D8%B9%D9%8A/midterm/social-context-midterm-2025.pdf"
+                },
+                {
+                  "id": "social-context-midterm-2024",
+                  "type": "exam",
+                  "title": {
+                    "ar": "اختبار منتصف الفصل التجريبي 2024",
+                    "en": "Midterm practice test 2024"
+                  },
+                  "examYear": "2024",
+                  "examType": "midterm",
+                  "file": "./data/files/first/term1/%D8%B3%D9%8A%D8%A7%D9%82%20%D8%A7%D8%AC%D8%AA%D9%85%D8%A7%D8%B9%D9%8A/midterm/social-context-midterm-2024.pdf"
+                }
+              ]
+            },
+            {
+              "id": "english-1",
+              "name": {
+                "ar": "English 1"
+              },
+              "resources": [
+                {
+                  "id": "english-1-midterm-test",
+                  "type": "exam",
+                  "title": {
+                    "ar": "اختبار منتصف الفصل (تجريبي)",
+                    "en": "Midterm practice test"
+                  },
+                  "examYear": "2025",
+                  "examType": "midterm",
+                  "file": "./data/files/first/term1/English%201/midterm/english-1-midterm-test.pdf"
+                },
+                {
+                  "id": "english-1-book",
+                  "type": "book",
+                  "title": {
+                    "ar": "كتاب تجريبي",
+                    "en": "Test book"
+                  },
+                  "file": "./data/files/first/term1/English%201/books/english-1-book.pdf"
+                },
+                {
+                  "id": "english-1-lecture",
+                  "type": "lecture-slide",
+                  "title": {
+                    "ar": "محاضرة تجريبية",
+                    "en": "Test lecture"
+                  },
+                  "file": "./data/files/first/term1/English%201/lectures/english-1-lecture.pdf"
+                },
+                {
+                  "id": "english-1-summary",
+                  "type": "summary",
+                  "title": {
+                    "ar": "ملخص تجريبي",
+                    "en": "Test summary"
+                  },
+                  "file": "./data/files/first/term1/English%201/summaries/english-1-summary.pdf"
+                },
+                {
+                  "id": "english-1-quiz",
+                  "type": "quiz",
+                  "title": {
+                    "ar": "كويز تجريبي",
+                    "en": "Test quiz"
+                  },
+                  "file": "./data/files/first/term1/English%201/quizzes/english-1-quiz.pdf"
+                },
+                {
+                  "id": "english-1-assignment",
+                  "type": "assignment",
+                  "title": {
+                    "ar": "واجب تجريبي",
+                    "en": "Test assignment"
+                  },
+                  "file": "./data/files/first/term1/English%201/assignments/english-1-assignment.pdf"
+                },
+                {
+                  "id": "english-1-oral",
+                  "type": "oral",
+                  "title": {
+                    "ar": "اختبار شفهي تجريبي",
+                    "en": "Oral practice test"
+                  },
+                  "file": "./data/files/first/term1/English%201/oral/english-1-oral.pdf"
+                },
+                {
+                  "id": "english-1-practical",
+                  "type": "practical",
+                  "title": {
+                    "ar": "اختبار عملي تجريبي",
+                    "en": "Practical practice test"
+                  },
+                  "file": "./data/files/first/term1/English%201/practical/english-1-practical.pdf"
+                },
+                {
+                  "id": "english-1-final-2025",
+                  "type": "exam",
+                  "title": {
+                    "ar": "امتحان نهائي تجريبي 2025",
+                    "en": "Final practice exam 2025"
+                  },
+                  "examYear": "2025",
+                  "examType": "final",
+                  "file": "./data/files/first/term1/English%201/final/english-1-final-2025.pdf"
+                },
+                {
+                  "id": "english-1-final-2024",
+                  "type": "exam",
+                  "title": {
+                    "ar": "امتحان نهائي تجريبي 2024",
+                    "en": "Final practice exam 2024"
+                  },
+                  "examYear": "2024",
+                  "examType": "final",
+                  "file": "./data/files/first/term1/English%201/final/english-1-final-2024.pdf"
+                },
+                {
+                  "id": "english-1-midterm-2025",
+                  "type": "exam",
+                  "title": {
+                    "ar": "اختبار منتصف الفصل التجريبي 2025",
+                    "en": "Midterm practice test 2025"
+                  },
+                  "examYear": "2025",
+                  "examType": "midterm",
+                  "file": "./data/files/first/term1/English%201/midterm/english-1-midterm-2025.pdf"
+                },
+                {
+                  "id": "english-1-midterm-2024",
+                  "type": "exam",
+                  "title": {
+                    "ar": "اختبار منتصف الفصل التجريبي 2024",
+                    "en": "Midterm practice test 2024"
+                  },
+                  "examYear": "2024",
+                  "examType": "midterm",
+                  "file": "./data/files/first/term1/English%201/midterm/english-1-midterm-2024.pdf"
+                }
+              ]
+            },
+            {
+              "id": "cpp",
+              "name": {
+                "ar": "أساسيات برمجة C++"
+              },
+              "resources": [
+                {
+                  "id": "cpp-midterm-test",
+                  "type": "exam",
+                  "title": {
+                    "ar": "اختبار منتصف الفصل (تجريبي)",
+                    "en": "Midterm practice test"
+                  },
+                  "examYear": "2025",
+                  "examType": "midterm",
+                  "file": "./data/files/first/term1/%D8%A3%D8%B3%D8%A7%D8%B3%D9%8A%D8%A7%D8%AA%20%D8%A8%D8%B1%D9%85%D8%AC%D8%A9%20C%2B%2B/midterm/cpp-midterm-test.pdf"
+                },
+                {
+                  "id": "cpp-book",
+                  "type": "book",
+                  "title": {
+                    "ar": "كتاب تجريبي",
+                    "en": "Test book"
+                  },
+                  "file": "./data/files/first/term1/%D8%A3%D8%B3%D8%A7%D8%B3%D9%8A%D8%A7%D8%AA%20%D8%A8%D8%B1%D9%85%D8%AC%D8%A9%20C%2B%2B/books/cpp-book.pdf"
+                },
+                {
+                  "id": "cpp-lecture",
+                  "type": "lecture-slide",
+                  "title": {
+                    "ar": "محاضرة تجريبية",
+                    "en": "Test lecture"
+                  },
+                  "file": "./data/files/first/term1/%D8%A3%D8%B3%D8%A7%D8%B3%D9%8A%D8%A7%D8%AA%20%D8%A8%D8%B1%D9%85%D8%AC%D8%A9%20C%2B%2B/lectures/cpp-lecture.pdf"
+                },
+                {
+                  "id": "cpp-summary",
+                  "type": "summary",
+                  "title": {
+                    "ar": "ملخص تجريبي",
+                    "en": "Test summary"
+                  },
+                  "file": "./data/files/first/term1/%D8%A3%D8%B3%D8%A7%D8%B3%D9%8A%D8%A7%D8%AA%20%D8%A8%D8%B1%D9%85%D8%AC%D8%A9%20C%2B%2B/summaries/cpp-summary.pdf"
+                },
+                {
+                  "id": "cpp-quiz",
+                  "type": "quiz",
+                  "title": {
+                    "ar": "كويز تجريبي",
+                    "en": "Test quiz"
+                  },
+                  "file": "./data/files/first/term1/%D8%A3%D8%B3%D8%A7%D8%B3%D9%8A%D8%A7%D8%AA%20%D8%A8%D8%B1%D9%85%D8%AC%D8%A9%20C%2B%2B/quizzes/cpp-quiz.pdf"
+                },
+                {
+                  "id": "cpp-assignment",
+                  "type": "assignment",
+                  "title": {
+                    "ar": "واجب تجريبي",
+                    "en": "Test assignment"
+                  },
+                  "file": "./data/files/first/term1/%D8%A3%D8%B3%D8%A7%D8%B3%D9%8A%D8%A7%D8%AA%20%D8%A8%D8%B1%D9%85%D8%AC%D8%A9%20C%2B%2B/assignments/cpp-assignment.pdf"
+                },
+                {
+                  "id": "cpp-oral",
+                  "type": "oral",
+                  "title": {
+                    "ar": "اختبار شفهي تجريبي",
+                    "en": "Oral practice test"
+                  },
+                  "file": "./data/files/first/term1/%D8%A3%D8%B3%D8%A7%D8%B3%D9%8A%D8%A7%D8%AA%20%D8%A8%D8%B1%D9%85%D8%AC%D8%A9%20C%2B%2B/oral/cpp-oral.pdf"
+                },
+                {
+                  "id": "cpp-practical",
+                  "type": "practical",
+                  "title": {
+                    "ar": "اختبار عملي تجريبي",
+                    "en": "Practical practice test"
+                  },
+                  "file": "./data/files/first/term1/%D8%A3%D8%B3%D8%A7%D8%B3%D9%8A%D8%A7%D8%AA%20%D8%A8%D8%B1%D9%85%D8%AC%D8%A9%20C%2B%2B/practical/cpp-practical.pdf"
+                },
+                {
+                  "id": "cpp-final-2025",
+                  "type": "exam",
+                  "title": {
+                    "ar": "امتحان نهائي تجريبي 2025",
+                    "en": "Final practice exam 2025"
+                  },
+                  "examYear": "2025",
+                  "examType": "final",
+                  "file": "./data/files/first/term1/%D8%A3%D8%B3%D8%A7%D8%B3%D9%8A%D8%A7%D8%AA%20%D8%A8%D8%B1%D9%85%D8%AC%D8%A9%20C%2B%2B/final/cpp-final-2025.pdf"
+                },
+                {
+                  "id": "cpp-final-2024",
+                  "type": "exam",
+                  "title": {
+                    "ar": "امتحان نهائي تجريبي 2024",
+                    "en": "Final practice exam 2024"
+                  },
+                  "examYear": "2024",
+                  "examType": "final",
+                  "file": "./data/files/first/term1/%D8%A3%D8%B3%D8%A7%D8%B3%D9%8A%D8%A7%D8%AA%20%D8%A8%D8%B1%D9%85%D8%AC%D8%A9%20C%2B%2B/final/cpp-final-2024.pdf"
+                },
+                {
+                  "id": "cpp-midterm-2025",
+                  "type": "exam",
+                  "title": {
+                    "ar": "اختبار منتصف الفصل التجريبي 2025",
+                    "en": "Midterm practice test 2025"
+                  },
+                  "examYear": "2025",
+                  "examType": "midterm",
+                  "file": "./data/files/first/term1/%D8%A3%D8%B3%D8%A7%D8%B3%D9%8A%D8%A7%D8%AA%20%D8%A8%D8%B1%D9%85%D8%AC%D8%A9%20C%2B%2B/midterm/cpp-midterm-2025.pdf"
+                },
+                {
+                  "id": "cpp-midterm-2024",
+                  "type": "exam",
+                  "title": {
+                    "ar": "اختبار منتصف الفصل التجريبي 2024",
+                    "en": "Midterm practice test 2024"
+                  },
+                  "examYear": "2024",
+                  "examType": "midterm",
+                  "file": "./data/files/first/term1/%D8%A3%D8%B3%D8%A7%D8%B3%D9%8A%D8%A7%D8%AA%20%D8%A8%D8%B1%D9%85%D8%AC%D8%A9%20C%2B%2B/midterm/cpp-midterm-2024.pdf"
+                }
+              ]
+            },
+            {
+              "id": "math-0",
+              "name": {
+                "ar": "Math 0"
+              },
+              "resources": [
+                {
+                  "id": "math-0-midterm-test",
+                  "type": "exam",
+                  "title": {
+                    "ar": "اختبار منتصف الفصل (تجريبي)",
+                    "en": "Midterm practice test"
+                  },
+                  "examYear": "2025",
+                  "examType": "midterm",
+                  "file": "./data/files/first/term1/Math%200/midterm/math-0-midterm-test.pdf"
+                },
+                {
+                  "id": "math-0-book",
+                  "type": "book",
+                  "title": {
+                    "ar": "كتاب تجريبي",
+                    "en": "Test book"
+                  },
+                  "file": "./data/files/first/term1/Math%200/books/math-0-book.pdf"
+                },
+                {
+                  "id": "math-0-lecture",
+                  "type": "lecture-slide",
+                  "title": {
+                    "ar": "محاضرة تجريبية",
+                    "en": "Test lecture"
+                  },
+                  "file": "./data/files/first/term1/Math%200/lectures/math-0-lecture.pdf"
+                },
+                {
+                  "id": "math-0-summary",
+                  "type": "summary",
+                  "title": {
+                    "ar": "ملخص تجريبي",
+                    "en": "Test summary"
+                  },
+                  "file": "./data/files/first/term1/Math%200/summaries/math-0-summary.pdf"
+                },
+                {
+                  "id": "math-0-quiz",
+                  "type": "quiz",
+                  "title": {
+                    "ar": "كويز تجريبي",
+                    "en": "Test quiz"
+                  },
+                  "file": "./data/files/first/term1/Math%200/quizzes/math-0-quiz.pdf"
+                },
+                {
+                  "id": "math-0-assignment",
+                  "type": "assignment",
+                  "title": {
+                    "ar": "واجب تجريبي",
+                    "en": "Test assignment"
+                  },
+                  "file": "./data/files/first/term1/Math%200/assignments/math-0-assignment.pdf"
+                },
+                {
+                  "id": "math-0-oral",
+                  "type": "oral",
+                  "title": {
+                    "ar": "اختبار شفهي تجريبي",
+                    "en": "Oral practice test"
+                  },
+                  "file": "./data/files/first/term1/Math%200/oral/math-0-oral.pdf"
+                },
+                {
+                  "id": "math-0-practical",
+                  "type": "practical",
+                  "title": {
+                    "ar": "اختبار عملي تجريبي",
+                    "en": "Practical practice test"
+                  },
+                  "file": "./data/files/first/term1/Math%200/practical/math-0-practical.pdf"
+                },
+                {
+                  "id": "math-0-final-2025",
+                  "type": "exam",
+                  "title": {
+                    "ar": "امتحان نهائي تجريبي 2025",
+                    "en": "Final practice exam 2025"
+                  },
+                  "examYear": "2025",
+                  "examType": "final",
+                  "file": "./data/files/first/term1/Math%200/final/math-0-final-2025.pdf"
+                },
+                {
+                  "id": "math-0-final-2024",
+                  "type": "exam",
+                  "title": {
+                    "ar": "امتحان نهائي تجريبي 2024",
+                    "en": "Final practice exam 2024"
+                  },
+                  "examYear": "2024",
+                  "examType": "final",
+                  "file": "./data/files/first/term1/Math%200/final/math-0-final-2024.pdf"
+                },
+                {
+                  "id": "math-0-midterm-2025",
+                  "type": "exam",
+                  "title": {
+                    "ar": "اختبار منتصف الفصل التجريبي 2025",
+                    "en": "Midterm practice test 2025"
+                  },
+                  "examYear": "2025",
+                  "examType": "midterm",
+                  "file": "./data/files/first/term1/Math%200/midterm/math-0-midterm-2025.pdf"
+                },
+                {
+                  "id": "math-0-midterm-2024",
+                  "type": "exam",
+                  "title": {
+                    "ar": "اختبار منتصف الفصل التجريبي 2024",
+                    "en": "Midterm practice test 2024"
+                  },
+                  "examYear": "2024",
+                  "examType": "midterm",
+                  "file": "./data/files/first/term1/Math%200/midterm/math-0-midterm-2024.pdf"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "second",
+          "subjects": [
+            {
+              "id": "is",
+              "name": {
+                "ar": "IS"
+              },
+              "resources": [
+                {
+                  "id": "is-midterm-test",
+                  "type": "exam",
+                  "title": {
+                    "ar": "اختبار منتصف الفصل (تجريبي)",
+                    "en": "Midterm practice test"
+                  },
+                  "examYear": "2025",
+                  "examType": "midterm",
+                  "file": "./data/files/first/term2/IS/midterm/is-midterm-test.pdf"
+                },
+                {
+                  "id": "is-book",
+                  "type": "book",
+                  "title": {
+                    "ar": "كتاب تجريبي",
+                    "en": "Test book"
+                  },
+                  "file": "./data/files/first/term2/IS/books/is-book.pdf"
+                },
+                {
+                  "id": "is-lecture",
+                  "type": "lecture-slide",
+                  "title": {
+                    "ar": "محاضرة تجريبية",
+                    "en": "Test lecture"
+                  },
+                  "file": "./data/files/first/term2/IS/lectures/is-lecture.pdf"
+                },
+                {
+                  "id": "is-summary",
+                  "type": "summary",
+                  "title": {
+                    "ar": "ملخص تجريبي",
+                    "en": "Test summary"
+                  },
+                  "file": "./data/files/first/term2/IS/summaries/is-summary.pdf"
+                },
+                {
+                  "id": "is-quiz",
+                  "type": "quiz",
+                  "title": {
+                    "ar": "كويز تجريبي",
+                    "en": "Test quiz"
+                  },
+                  "file": "./data/files/first/term2/IS/quizzes/is-quiz.pdf"
+                },
+                {
+                  "id": "is-assignment",
+                  "type": "assignment",
+                  "title": {
+                    "ar": "واجب تجريبي",
+                    "en": "Test assignment"
+                  },
+                  "file": "./data/files/first/term2/IS/assignments/is-assignment.pdf"
+                },
+                {
+                  "id": "is-oral",
+                  "type": "oral",
+                  "title": {
+                    "ar": "اختبار شفهي تجريبي",
+                    "en": "Oral practice test"
+                  },
+                  "file": "./data/files/first/term2/IS/oral/is-oral.pdf"
+                },
+                {
+                  "id": "is-practical",
+                  "type": "practical",
+                  "title": {
+                    "ar": "اختبار عملي تجريبي",
+                    "en": "Practical practice test"
+                  },
+                  "file": "./data/files/first/term2/IS/practical/is-practical.pdf"
+                },
+                {
+                  "id": "is-final-2025",
+                  "type": "exam",
+                  "title": {
+                    "ar": "امتحان نهائي تجريبي 2025",
+                    "en": "Final practice exam 2025"
+                  },
+                  "examYear": "2025",
+                  "examType": "final",
+                  "file": "./data/files/first/term2/IS/final/is-final-2025.pdf"
+                },
+                {
+                  "id": "is-final-2024",
+                  "type": "exam",
+                  "title": {
+                    "ar": "امتحان نهائي تجريبي 2024",
+                    "en": "Final practice exam 2024"
+                  },
+                  "examYear": "2024",
+                  "examType": "final",
+                  "file": "./data/files/first/term2/IS/final/is-final-2024.pdf"
+                },
+                {
+                  "id": "is-midterm-2025",
+                  "type": "exam",
+                  "title": {
+                    "ar": "اختبار منتصف الفصل التجريبي 2025",
+                    "en": "Midterm practice test 2025"
+                  },
+                  "examYear": "2025",
+                  "examType": "midterm",
+                  "file": "./data/files/first/term2/IS/midterm/is-midterm-2025.pdf"
+                },
+                {
+                  "id": "is-midterm-2024",
+                  "type": "exam",
+                  "title": {
+                    "ar": "اختبار منتصف الفصل التجريبي 2024",
+                    "en": "Midterm practice test 2024"
+                  },
+                  "examYear": "2024",
+                  "examType": "midterm",
+                  "file": "./data/files/first/term2/IS/midterm/is-midterm-2024.pdf"
+                }
+              ]
+            },
+            {
+              "id": "math-2",
+              "name": {
+                "ar": "Math 2"
+              },
+              "resources": [
+                {
+                  "id": "math-2-midterm-test",
+                  "type": "exam",
+                  "title": {
+                    "ar": "اختبار منتصف الفصل (تجريبي)",
+                    "en": "Midterm practice test"
+                  },
+                  "examYear": "2025",
+                  "examType": "midterm",
+                  "file": "./data/files/first/term2/Math%202/midterm/math-2-midterm-test.pdf"
+                },
+                {
+                  "id": "math-2-book",
+                  "type": "book",
+                  "title": {
+                    "ar": "كتاب تجريبي",
+                    "en": "Test book"
+                  },
+                  "file": "./data/files/first/term2/Math%202/books/math-2-book.pdf"
+                },
+                {
+                  "id": "math-2-lecture",
+                  "type": "lecture-slide",
+                  "title": {
+                    "ar": "محاضرة تجريبية",
+                    "en": "Test lecture"
+                  },
+                  "file": "./data/files/first/term2/Math%202/lectures/math-2-lecture.pdf"
+                },
+                {
+                  "id": "math-2-summary",
+                  "type": "summary",
+                  "title": {
+                    "ar": "ملخص تجريبي",
+                    "en": "Test summary"
+                  },
+                  "file": "./data/files/first/term2/Math%202/summaries/math-2-summary.pdf"
+                },
+                {
+                  "id": "math-2-quiz",
+                  "type": "quiz",
+                  "title": {
+                    "ar": "كويز تجريبي",
+                    "en": "Test quiz"
+                  },
+                  "file": "./data/files/first/term2/Math%202/quizzes/math-2-quiz.pdf"
+                },
+                {
+                  "id": "math-2-assignment",
+                  "type": "assignment",
+                  "title": {
+                    "ar": "واجب تجريبي",
+                    "en": "Test assignment"
+                  },
+                  "file": "./data/files/first/term2/Math%202/assignments/math-2-assignment.pdf"
+                },
+                {
+                  "id": "math-2-oral",
+                  "type": "oral",
+                  "title": {
+                    "ar": "اختبار شفهي تجريبي",
+                    "en": "Oral practice test"
+                  },
+                  "file": "./data/files/first/term2/Math%202/oral/math-2-oral.pdf"
+                },
+                {
+                  "id": "math-2-practical",
+                  "type": "practical",
+                  "title": {
+                    "ar": "اختبار عملي تجريبي",
+                    "en": "Practical practice test"
+                  },
+                  "file": "./data/files/first/term2/Math%202/practical/math-2-practical.pdf"
+                },
+                {
+                  "id": "math-2-final-2025",
+                  "type": "exam",
+                  "title": {
+                    "ar": "امتحان نهائي تجريبي 2025",
+                    "en": "Final practice exam 2025"
+                  },
+                  "examYear": "2025",
+                  "examType": "final",
+                  "file": "./data/files/first/term2/Math%202/final/math-2-final-2025.pdf"
+                },
+                {
+                  "id": "math-2-final-2024",
+                  "type": "exam",
+                  "title": {
+                    "ar": "امتحان نهائي تجريبي 2024",
+                    "en": "Final practice exam 2024"
+                  },
+                  "examYear": "2024",
+                  "examType": "final",
+                  "file": "./data/files/first/term2/Math%202/final/math-2-final-2024.pdf"
+                },
+                {
+                  "id": "math-2-midterm-2025",
+                  "type": "exam",
+                  "title": {
+                    "ar": "اختبار منتصف الفصل التجريبي 2025",
+                    "en": "Midterm practice test 2025"
+                  },
+                  "examYear": "2025",
+                  "examType": "midterm",
+                  "file": "./data/files/first/term2/Math%202/midterm/math-2-midterm-2025.pdf"
+                },
+                {
+                  "id": "math-2-midterm-2024",
+                  "type": "exam",
+                  "title": {
+                    "ar": "اختبار منتصف الفصل التجريبي 2024",
+                    "en": "Midterm practice test 2024"
+                  },
+                  "examYear": "2024",
+                  "examType": "midterm",
+                  "file": "./data/files/first/term2/Math%202/midterm/math-2-midterm-2024.pdf"
+                }
+              ]
+            },
+            {
+              "id": "english-2",
+              "name": {
+                "ar": "English 2"
+              },
+              "resources": [
+                {
+                  "id": "english-2-midterm-test",
+                  "type": "exam",
+                  "title": {
+                    "ar": "اختبار منتصف الفصل (تجريبي)",
+                    "en": "Midterm practice test"
+                  },
+                  "examYear": "2025",
+                  "examType": "midterm",
+                  "file": "./data/files/first/term2/English%202/midterm/english-2-midterm-test.pdf"
+                },
+                {
+                  "id": "english-2-book",
+                  "type": "book",
+                  "title": {
+                    "ar": "كتاب تجريبي",
+                    "en": "Test book"
+                  },
+                  "file": "./data/files/first/term2/English%202/books/english-2-book.pdf"
+                },
+                {
+                  "id": "english-2-lecture",
+                  "type": "lecture-slide",
+                  "title": {
+                    "ar": "محاضرة تجريبية",
+                    "en": "Test lecture"
+                  },
+                  "file": "./data/files/first/term2/English%202/lectures/english-2-lecture.pdf"
+                },
+                {
+                  "id": "english-2-summary",
+                  "type": "summary",
+                  "title": {
+                    "ar": "ملخص تجريبي",
+                    "en": "Test summary"
+                  },
+                  "file": "./data/files/first/term2/English%202/summaries/english-2-summary.pdf"
+                },
+                {
+                  "id": "english-2-quiz",
+                  "type": "quiz",
+                  "title": {
+                    "ar": "كويز تجريبي",
+                    "en": "Test quiz"
+                  },
+                  "file": "./data/files/first/term2/English%202/quizzes/english-2-quiz.pdf"
+                },
+                {
+                  "id": "english-2-assignment",
+                  "type": "assignment",
+                  "title": {
+                    "ar": "واجب تجريبي",
+                    "en": "Test assignment"
+                  },
+                  "file": "./data/files/first/term2/English%202/assignments/english-2-assignment.pdf"
+                },
+                {
+                  "id": "english-2-oral",
+                  "type": "oral",
+                  "title": {
+                    "ar": "اختبار شفهي تجريبي",
+                    "en": "Oral practice test"
+                  },
+                  "file": "./data/files/first/term2/English%202/oral/english-2-oral.pdf"
+                },
+                {
+                  "id": "english-2-practical",
+                  "type": "practical",
+                  "title": {
+                    "ar": "اختبار عملي تجريبي",
+                    "en": "Practical practice test"
+                  },
+                  "file": "./data/files/first/term2/English%202/practical/english-2-practical.pdf"
+                },
+                {
+                  "id": "english-2-final-2025",
+                  "type": "exam",
+                  "title": {
+                    "ar": "امتحان نهائي تجريبي 2025",
+                    "en": "Final practice exam 2025"
+                  },
+                  "examYear": "2025",
+                  "examType": "final",
+                  "file": "./data/files/first/term2/English%202/final/english-2-final-2025.pdf"
+                },
+                {
+                  "id": "english-2-final-2024",
+                  "type": "exam",
+                  "title": {
+                    "ar": "امتحان نهائي تجريبي 2024",
+                    "en": "Final practice exam 2024"
+                  },
+                  "examYear": "2024",
+                  "examType": "final",
+                  "file": "./data/files/first/term2/English%202/final/english-2-final-2024.pdf"
+                },
+                {
+                  "id": "english-2-midterm-2025",
+                  "type": "exam",
+                  "title": {
+                    "ar": "اختبار منتصف الفصل التجريبي 2025",
+                    "en": "Midterm practice test 2025"
+                  },
+                  "examYear": "2025",
+                  "examType": "midterm",
+                  "file": "./data/files/first/term2/English%202/midterm/english-2-midterm-2025.pdf"
+                },
+                {
+                  "id": "english-2-midterm-2024",
+                  "type": "exam",
+                  "title": {
+                    "ar": "اختبار منتصف الفصل التجريبي 2024",
+                    "en": "Midterm practice test 2024"
+                  },
+                  "examYear": "2024",
+                  "examType": "midterm",
+                  "file": "./data/files/first/term2/English%202/midterm/english-2-midterm-2024.pdf"
+                }
+              ]
+            },
+            {
+              "id": "csharp",
+              "name": {
+                "ar": "برمجة C#"
+              },
+              "resources": [
+                {
+                  "id": "csharp-midterm-test",
+                  "type": "exam",
+                  "title": {
+                    "ar": "اختبار منتصف الفصل (تجريبي)",
+                    "en": "Midterm practice test"
+                  },
+                  "examYear": "2025",
+                  "examType": "midterm",
+                  "file": "./data/files/first/term2/%D8%A8%D8%B1%D9%85%D8%AC%D8%A9%20C%23/midterm/csharp-midterm-test.pdf"
+                },
+                {
+                  "id": "csharp-book",
+                  "type": "book",
+                  "title": {
+                    "ar": "كتاب تجريبي",
+                    "en": "Test book"
+                  },
+                  "file": "./data/files/first/term2/%D8%A8%D8%B1%D9%85%D8%AC%D8%A9%20C%23/books/csharp-book.pdf"
+                },
+                {
+                  "id": "csharp-lecture",
+                  "type": "lecture-slide",
+                  "title": {
+                    "ar": "محاضرة تجريبية",
+                    "en": "Test lecture"
+                  },
+                  "file": "./data/files/first/term2/%D8%A8%D8%B1%D9%85%D8%AC%D8%A9%20C%23/lectures/csharp-lecture.pdf"
+                },
+                {
+                  "id": "csharp-summary",
+                  "type": "summary",
+                  "title": {
+                    "ar": "ملخص تجريبي",
+                    "en": "Test summary"
+                  },
+                  "file": "./data/files/first/term2/%D8%A8%D8%B1%D9%85%D8%AC%D8%A9%20C%23/summaries/csharp-summary.pdf"
+                },
+                {
+                  "id": "csharp-quiz",
+                  "type": "quiz",
+                  "title": {
+                    "ar": "كويز تجريبي",
+                    "en": "Test quiz"
+                  },
+                  "file": "./data/files/first/term2/%D8%A8%D8%B1%D9%85%D8%AC%D8%A9%20C%23/quizzes/csharp-quiz.pdf"
+                },
+                {
+                  "id": "csharp-assignment",
+                  "type": "assignment",
+                  "title": {
+                    "ar": "واجب تجريبي",
+                    "en": "Test assignment"
+                  },
+                  "file": "./data/files/first/term2/%D8%A8%D8%B1%D9%85%D8%AC%D8%A9%20C%23/assignments/csharp-assignment.pdf"
+                },
+                {
+                  "id": "csharp-oral",
+                  "type": "oral",
+                  "title": {
+                    "ar": "اختبار شفهي تجريبي",
+                    "en": "Oral practice test"
+                  },
+                  "file": "./data/files/first/term2/%D8%A8%D8%B1%D9%85%D8%AC%D8%A9%20C%23/oral/csharp-oral.pdf"
+                },
+                {
+                  "id": "csharp-practical",
+                  "type": "practical",
+                  "title": {
+                    "ar": "اختبار عملي تجريبي",
+                    "en": "Practical practice test"
+                  },
+                  "file": "./data/files/first/term2/%D8%A8%D8%B1%D9%85%D8%AC%D8%A9%20C%23/practical/csharp-practical.pdf"
+                },
+                {
+                  "id": "csharp-final-2025",
+                  "type": "exam",
+                  "title": {
+                    "ar": "امتحان نهائي تجريبي 2025",
+                    "en": "Final practice exam 2025"
+                  },
+                  "examYear": "2025",
+                  "examType": "final",
+                  "file": "./data/files/first/term2/%D8%A8%D8%B1%D9%85%D8%AC%D8%A9%20C%23/final/csharp-final-2025.pdf"
+                },
+                {
+                  "id": "csharp-final-2024",
+                  "type": "exam",
+                  "title": {
+                    "ar": "امتحان نهائي تجريبي 2024",
+                    "en": "Final practice exam 2024"
+                  },
+                  "examYear": "2024",
+                  "examType": "final",
+                  "file": "./data/files/first/term2/%D8%A8%D8%B1%D9%85%D8%AC%D8%A9%20C%23/final/csharp-final-2024.pdf"
+                },
+                {
+                  "id": "csharp-midterm-2025",
+                  "type": "exam",
+                  "title": {
+                    "ar": "اختبار منتصف الفصل التجريبي 2025",
+                    "en": "Midterm practice test 2025"
+                  },
+                  "examYear": "2025",
+                  "examType": "midterm",
+                  "file": "./data/files/first/term2/%D8%A8%D8%B1%D9%85%D8%AC%D8%A9%20C%23/midterm/csharp-midterm-2025.pdf"
+                },
+                {
+                  "id": "csharp-midterm-2024",
+                  "type": "exam",
+                  "title": {
+                    "ar": "اختبار منتصف الفصل التجريبي 2024",
+                    "en": "Midterm practice test 2024"
+                  },
+                  "examYear": "2024",
+                  "examType": "midterm",
+                  "file": "./data/files/first/term2/%D8%A8%D8%B1%D9%85%D8%AC%D8%A9%20C%23/midterm/csharp-midterm-2024.pdf"
+                }
+              ]
+            },
+            {
+              "id": "electronics",
+              "name": {
+                "ar": "Electronics"
+              },
+              "resources": [
+                {
+                  "id": "electronics-midterm-test",
+                  "type": "exam",
+                  "title": {
+                    "ar": "اختبار منتصف الفصل (تجريبي)",
+                    "en": "Midterm practice test"
+                  },
+                  "examYear": "2025",
+                  "examType": "midterm",
+                  "file": "./data/files/first/term2/Electronics/midterm/electronics-midterm-test.pdf"
+                },
+                {
+                  "id": "electronics-book",
+                  "type": "book",
+                  "title": {
+                    "ar": "كتاب تجريبي",
+                    "en": "Test book"
+                  },
+                  "file": "./data/files/first/term2/Electronics/books/electronics-book.pdf"
+                },
+                {
+                  "id": "electronics-lecture",
+                  "type": "lecture-slide",
+                  "title": {
+                    "ar": "محاضرة تجريبية",
+                    "en": "Test lecture"
+                  },
+                  "file": "./data/files/first/term2/Electronics/lectures/electronics-lecture.pdf"
+                },
+                {
+                  "id": "electronics-summary",
+                  "type": "summary",
+                  "title": {
+                    "ar": "ملخص تجريبي",
+                    "en": "Test summary"
+                  },
+                  "file": "./data/files/first/term2/Electronics/summaries/electronics-summary.pdf"
+                },
+                {
+                  "id": "electronics-quiz",
+                  "type": "quiz",
+                  "title": {
+                    "ar": "كويز تجريبي",
+                    "en": "Test quiz"
+                  },
+                  "file": "./data/files/first/term2/Electronics/quizzes/electronics-quiz.pdf"
+                },
+                {
+                  "id": "electronics-assignment",
+                  "type": "assignment",
+                  "title": {
+                    "ar": "واجب تجريبي",
+                    "en": "Test assignment"
+                  },
+                  "file": "./data/files/first/term2/Electronics/assignments/electronics-assignment.pdf"
+                },
+                {
+                  "id": "electronics-oral",
+                  "type": "oral",
+                  "title": {
+                    "ar": "اختبار شفهي تجريبي",
+                    "en": "Oral practice test"
+                  },
+                  "file": "./data/files/first/term2/Electronics/oral/electronics-oral.pdf"
+                },
+                {
+                  "id": "electronics-practical",
+                  "type": "practical",
+                  "title": {
+                    "ar": "اختبار عملي تجريبي",
+                    "en": "Practical practice test"
+                  },
+                  "file": "./data/files/first/term2/Electronics/practical/electronics-practical.pdf"
+                },
+                {
+                  "id": "electronics-final-2025",
+                  "type": "exam",
+                  "title": {
+                    "ar": "امتحان نهائي تجريبي 2025",
+                    "en": "Final practice exam 2025"
+                  },
+                  "examYear": "2025",
+                  "examType": "final",
+                  "file": "./data/files/first/term2/Electronics/final/electronics-final-2025.pdf"
+                },
+                {
+                  "id": "electronics-final-2024",
+                  "type": "exam",
+                  "title": {
+                    "ar": "امتحان نهائي تجريبي 2024",
+                    "en": "Final practice exam 2024"
+                  },
+                  "examYear": "2024",
+                  "examType": "final",
+                  "file": "./data/files/first/term2/Electronics/final/electronics-final-2024.pdf"
+                },
+                {
+                  "id": "electronics-midterm-2025",
+                  "type": "exam",
+                  "title": {
+                    "ar": "اختبار منتصف الفصل التجريبي 2025",
+                    "en": "Midterm practice test 2025"
+                  },
+                  "examYear": "2025",
+                  "examType": "midterm",
+                  "file": "./data/files/first/term2/Electronics/midterm/electronics-midterm-2025.pdf"
+                },
+                {
+                  "id": "electronics-midterm-2024",
+                  "type": "exam",
+                  "title": {
+                    "ar": "اختبار منتصف الفصل التجريبي 2024",
+                    "en": "Midterm practice test 2024"
+                  },
+                  "examYear": "2024",
+                  "examType": "midterm",
+                  "file": "./data/files/first/term2/Electronics/midterm/electronics-midterm-2024.pdf"
+                }
+              ]
+            },
+            {
+              "id": "computing-economics",
+              "name": {
+                "ar": "Computing Economics"
+              },
+              "resources": [
+                {
+                  "id": "computing-economics-midterm-test",
+                  "type": "exam",
+                  "title": {
+                    "ar": "اختبار منتصف الفصل (تجريبي)",
+                    "en": "Midterm practice test"
+                  },
+                  "examYear": "2025",
+                  "examType": "midterm",
+                  "file": "./data/files/first/term2/Computing%20Economics/midterm/computing-economics-midterm-test.pdf"
+                },
+                {
+                  "id": "computing-economics-book",
+                  "type": "book",
+                  "title": {
+                    "ar": "كتاب تجريبي",
+                    "en": "Test book"
+                  },
+                  "file": "./data/files/first/term2/Computing%20Economics/books/computing-economics-book.pdf"
+                },
+                {
+                  "id": "computing-economics-lecture",
+                  "type": "lecture-slide",
+                  "title": {
+                    "ar": "محاضرة تجريبية",
+                    "en": "Test lecture"
+                  },
+                  "file": "./data/files/first/term2/Computing%20Economics/lectures/computing-economics-lecture.pdf"
+                },
+                {
+                  "id": "computing-economics-summary",
+                  "type": "summary",
+                  "title": {
+                    "ar": "ملخص تجريبي",
+                    "en": "Test summary"
+                  },
+                  "file": "./data/files/first/term2/Computing%20Economics/summaries/computing-economics-summary.pdf"
+                },
+                {
+                  "id": "computing-economics-quiz",
+                  "type": "quiz",
+                  "title": {
+                    "ar": "كويز تجريبي",
+                    "en": "Test quiz"
+                  },
+                  "file": "./data/files/first/term2/Computing%20Economics/quizzes/computing-economics-quiz.pdf"
+                },
+                {
+                  "id": "computing-economics-assignment",
+                  "type": "assignment",
+                  "title": {
+                    "ar": "واجب تجريبي",
+                    "en": "Test assignment"
+                  },
+                  "file": "./data/files/first/term2/Computing%20Economics/assignments/computing-economics-assignment.pdf"
+                },
+                {
+                  "id": "computing-economics-oral",
+                  "type": "oral",
+                  "title": {
+                    "ar": "اختبار شفهي تجريبي",
+                    "en": "Oral practice test"
+                  },
+                  "file": "./data/files/first/term2/Computing%20Economics/oral/computing-economics-oral.pdf"
+                },
+                {
+                  "id": "computing-economics-practical",
+                  "type": "practical",
+                  "title": {
+                    "ar": "اختبار عملي تجريبي",
+                    "en": "Practical practice test"
+                  },
+                  "file": "./data/files/first/term2/Computing%20Economics/practical/computing-economics-practical.pdf"
+                },
+                {
+                  "id": "computing-economics-final-2025",
+                  "type": "exam",
+                  "title": {
+                    "ar": "امتحان نهائي تجريبي 2025",
+                    "en": "Final practice exam 2025"
+                  },
+                  "examYear": "2025",
+                  "examType": "final",
+                  "file": "./data/files/first/term2/Computing%20Economics/final/computing-economics-final-2025.pdf"
+                },
+                {
+                  "id": "computing-economics-final-2024",
+                  "type": "exam",
+                  "title": {
+                    "ar": "امتحان نهائي تجريبي 2024",
+                    "en": "Final practice exam 2024"
+                  },
+                  "examYear": "2024",
+                  "examType": "final",
+                  "file": "./data/files/first/term2/Computing%20Economics/final/computing-economics-final-2024.pdf"
+                },
+                {
+                  "id": "computing-economics-midterm-2025",
+                  "type": "exam",
+                  "title": {
+                    "ar": "اختبار منتصف الفصل التجريبي 2025",
+                    "en": "Midterm practice test 2025"
+                  },
+                  "examYear": "2025",
+                  "examType": "midterm",
+                  "file": "./data/files/first/term2/Computing%20Economics/midterm/computing-economics-midterm-2025.pdf"
+                },
+                {
+                  "id": "computing-economics-midterm-2024",
+                  "type": "exam",
+                  "title": {
+                    "ar": "اختبار منتصف الفصل التجريبي 2024",
+                    "en": "Midterm practice test 2024"
+                  },
+                  "examYear": "2024",
+                  "examType": "midterm",
+                  "file": "./data/files/first/term2/Computing%20Economics/midterm/computing-economics-midterm-2024.pdf"
+                }
+              ]
+            },
+            {
+              "id": "personal-communication",
+              "name": {
+                "ar": "تواصل شخصي"
+              },
+              "resources": [
+                {
+                  "id": "personal-communication-midterm-test",
+                  "type": "exam",
+                  "title": {
+                    "ar": "اختبار منتصف الفصل (تجريبي)",
+                    "en": "Midterm practice test"
+                  },
+                  "examYear": "2025",
+                  "examType": "midterm",
+                  "file": "./data/files/first/term2/%D8%AA%D9%88%D8%A7%D8%B5%D9%84%20%D8%B4%D8%AE%D8%B5%D9%8A/midterm/personal-communication-midterm-test.pdf"
+                },
+                {
+                  "id": "personal-communication-book",
+                  "type": "book",
+                  "title": {
+                    "ar": "كتاب تجريبي",
+                    "en": "Test book"
+                  },
+                  "file": "./data/files/first/term2/%D8%AA%D9%88%D8%A7%D8%B5%D9%84%20%D8%B4%D8%AE%D8%B5%D9%8A/books/personal-communication-book.pdf"
+                },
+                {
+                  "id": "personal-communication-lecture",
+                  "type": "lecture-slide",
+                  "title": {
+                    "ar": "محاضرة تجريبية",
+                    "en": "Test lecture"
+                  },
+                  "file": "./data/files/first/term2/%D8%AA%D9%88%D8%A7%D8%B5%D9%84%20%D8%B4%D8%AE%D8%B5%D9%8A/lectures/personal-communication-lecture.pdf"
+                },
+                {
+                  "id": "personal-communication-summary",
+                  "type": "summary",
+                  "title": {
+                    "ar": "ملخص تجريبي",
+                    "en": "Test summary"
+                  },
+                  "file": "./data/files/first/term2/%D8%AA%D9%88%D8%A7%D8%B5%D9%84%20%D8%B4%D8%AE%D8%B5%D9%8A/summaries/personal-communication-summary.pdf"
+                },
+                {
+                  "id": "personal-communication-quiz",
+                  "type": "quiz",
+                  "title": {
+                    "ar": "كويز تجريبي",
+                    "en": "Test quiz"
+                  },
+                  "file": "./data/files/first/term2/%D8%AA%D9%88%D8%A7%D8%B5%D9%84%20%D8%B4%D8%AE%D8%B5%D9%8A/quizzes/personal-communication-quiz.pdf"
+                },
+                {
+                  "id": "personal-communication-assignment",
+                  "type": "assignment",
+                  "title": {
+                    "ar": "واجب تجريبي",
+                    "en": "Test assignment"
+                  },
+                  "file": "./data/files/first/term2/%D8%AA%D9%88%D8%A7%D8%B5%D9%84%20%D8%B4%D8%AE%D8%B5%D9%8A/assignments/personal-communication-assignment.pdf"
+                },
+                {
+                  "id": "personal-communication-oral",
+                  "type": "oral",
+                  "title": {
+                    "ar": "اختبار شفهي تجريبي",
+                    "en": "Oral practice test"
+                  },
+                  "file": "./data/files/first/term2/%D8%AA%D9%88%D8%A7%D8%B5%D9%84%20%D8%B4%D8%AE%D8%B5%D9%8A/oral/personal-communication-oral.pdf"
+                },
+                {
+                  "id": "personal-communication-practical",
+                  "type": "practical",
+                  "title": {
+                    "ar": "اختبار عملي تجريبي",
+                    "en": "Practical practice test"
+                  },
+                  "file": "./data/files/first/term2/%D8%AA%D9%88%D8%A7%D8%B5%D9%84%20%D8%B4%D8%AE%D8%B5%D9%8A/practical/personal-communication-practical.pdf"
+                },
+                {
+                  "id": "personal-communication-final-2025",
+                  "type": "exam",
+                  "title": {
+                    "ar": "امتحان نهائي تجريبي 2025",
+                    "en": "Final practice exam 2025"
+                  },
+                  "examYear": "2025",
+                  "examType": "final",
+                  "file": "./data/files/first/term2/%D8%AA%D9%88%D8%A7%D8%B5%D9%84%20%D8%B4%D8%AE%D8%B5%D9%8A/final/personal-communication-final-2025.pdf"
+                },
+                {
+                  "id": "personal-communication-final-2024",
+                  "type": "exam",
+                  "title": {
+                    "ar": "امتحان نهائي تجريبي 2024",
+                    "en": "Final practice exam 2024"
+                  },
+                  "examYear": "2024",
+                  "examType": "final",
+                  "file": "./data/files/first/term2/%D8%AA%D9%88%D8%A7%D8%B5%D9%84%20%D8%B4%D8%AE%D8%B5%D9%8A/final/personal-communication-final-2024.pdf"
+                },
+                {
+                  "id": "personal-communication-midterm-2025",
+                  "type": "exam",
+                  "title": {
+                    "ar": "اختبار منتصف الفصل التجريبي 2025",
+                    "en": "Midterm practice test 2025"
+                  },
+                  "examYear": "2025",
+                  "examType": "midterm",
+                  "file": "./data/files/first/term2/%D8%AA%D9%88%D8%A7%D8%B5%D9%84%20%D8%B4%D8%AE%D8%B5%D9%8A/midterm/personal-communication-midterm-2025.pdf"
+                },
+                {
+                  "id": "personal-communication-midterm-2024",
+                  "type": "exam",
+                  "title": {
+                    "ar": "اختبار منتصف الفصل التجريبي 2024",
+                    "en": "Midterm practice test 2024"
+                  },
+                  "examYear": "2024",
+                  "examType": "midterm",
+                  "file": "./data/files/first/term2/%D8%AA%D9%88%D8%A7%D8%B5%D9%84%20%D8%B4%D8%AE%D8%B5%D9%8A/midterm/personal-communication-midterm-2024.pdf"
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "second",
+      "name": {
+        "ar": "الفرقة الثانية",
+        "en": "Second Year"
+      },
+      "semesters": [
+        {
+          "id": "first",
+          "subjects": [
+            {
+              "id": "web-programming",
+              "name": {
+                "ar": "Web Programming"
+              },
+              "resources": [
+                {
+                  "id": "web-programming-midterm-test",
+                  "type": "exam",
+                  "title": {
+                    "ar": "اختبار منتصف الفصل (تجريبي)",
+                    "en": "Midterm practice test"
+                  },
+                  "examYear": "2025",
+                  "examType": "midterm",
+                  "file": "./data/files/second/term1/Web%20Programming/midterm/web-programming-midterm-test.pdf"
+                },
+                {
+                  "id": "web-programming-book",
+                  "type": "book",
+                  "title": {
+                    "ar": "كتاب تجريبي",
+                    "en": "Test book"
+                  },
+                  "file": "./data/files/second/term1/Web%20Programming/books/web-programming-book.pdf"
+                },
+                {
+                  "id": "web-programming-lecture",
+                  "type": "lecture-slide",
+                  "title": {
+                    "ar": "محاضرة تجريبية",
+                    "en": "Test lecture"
+                  },
+                  "file": "./data/files/second/term1/Web%20Programming/lectures/web-programming-lecture.pdf"
+                },
+                {
+                  "id": "web-programming-summary",
+                  "type": "summary",
+                  "title": {
+                    "ar": "ملخص تجريبي",
+                    "en": "Test summary"
+                  },
+                  "file": "./data/files/second/term1/Web%20Programming/summaries/web-programming-summary.pdf"
+                },
+                {
+                  "id": "web-programming-quiz",
+                  "type": "quiz",
+                  "title": {
+                    "ar": "كويز تجريبي",
+                    "en": "Test quiz"
+                  },
+                  "file": "./data/files/second/term1/Web%20Programming/quizzes/web-programming-quiz.pdf"
+                },
+                {
+                  "id": "web-programming-assignment",
+                  "type": "assignment",
+                  "title": {
+                    "ar": "واجب تجريبي",
+                    "en": "Test assignment"
+                  },
+                  "file": "./data/files/second/term1/Web%20Programming/assignments/web-programming-assignment.pdf"
+                },
+                {
+                  "id": "web-programming-oral",
+                  "type": "oral",
+                  "title": {
+                    "ar": "اختبار شفهي تجريبي",
+                    "en": "Oral practice test"
+                  },
+                  "file": "./data/files/second/term1/Web%20Programming/oral/web-programming-oral.pdf"
+                },
+                {
+                  "id": "web-programming-practical",
+                  "type": "practical",
+                  "title": {
+                    "ar": "اختبار عملي تجريبي",
+                    "en": "Practical practice test"
+                  },
+                  "file": "./data/files/second/term1/Web%20Programming/practical/web-programming-practical.pdf"
+                },
+                {
+                  "id": "web-programming-final-2025",
+                  "type": "exam",
+                  "title": {
+                    "ar": "امتحان نهائي تجريبي 2025",
+                    "en": "Final practice exam 2025"
+                  },
+                  "examYear": "2025",
+                  "examType": "final",
+                  "file": "./data/files/second/term1/Web%20Programming/final/web-programming-final-2025.pdf"
+                },
+                {
+                  "id": "web-programming-final-2024",
+                  "type": "exam",
+                  "title": {
+                    "ar": "امتحان نهائي تجريبي 2024",
+                    "en": "Final practice exam 2024"
+                  },
+                  "examYear": "2024",
+                  "examType": "final",
+                  "file": "./data/files/second/term1/Web%20Programming/final/web-programming-final-2024.pdf"
+                },
+                {
+                  "id": "web-programming-midterm-2025",
+                  "type": "exam",
+                  "title": {
+                    "ar": "اختبار منتصف الفصل التجريبي 2025",
+                    "en": "Midterm practice test 2025"
+                  },
+                  "examYear": "2025",
+                  "examType": "midterm",
+                  "file": "./data/files/second/term1/Web%20Programming/midterm/web-programming-midterm-2025.pdf"
+                },
+                {
+                  "id": "web-programming-midterm-2024",
+                  "type": "exam",
+                  "title": {
+                    "ar": "اختبار منتصف الفصل التجريبي 2024",
+                    "en": "Midterm practice test 2024"
+                  },
+                  "examYear": "2024",
+                  "examType": "midterm",
+                  "file": "./data/files/second/term1/Web%20Programming/midterm/web-programming-midterm-2024.pdf"
+                }
+              ]
+            },
+            {
+              "id": "discrete-structure",
+              "name": {
+                "ar": "Discrete Structure"
+              },
+              "resources": [
+                {
+                  "id": "discrete-structure-midterm-test",
+                  "type": "exam",
+                  "title": {
+                    "ar": "اختبار منتصف الفصل (تجريبي)",
+                    "en": "Midterm practice test"
+                  },
+                  "examYear": "2025",
+                  "examType": "midterm",
+                  "file": "./data/files/second/term1/Discrete%20Structure/midterm/discrete-structure-midterm-test.pdf"
+                },
+                {
+                  "id": "discrete-structure-book",
+                  "type": "book",
+                  "title": {
+                    "ar": "كتاب تجريبي",
+                    "en": "Test book"
+                  },
+                  "file": "./data/files/second/term1/Discrete%20Structure/books/discrete-structure-book.pdf"
+                },
+                {
+                  "id": "discrete-structure-lecture",
+                  "type": "lecture-slide",
+                  "title": {
+                    "ar": "محاضرة تجريبية",
+                    "en": "Test lecture"
+                  },
+                  "file": "./data/files/second/term1/Discrete%20Structure/lectures/discrete-structure-lecture.pdf"
+                },
+                {
+                  "id": "discrete-structure-summary",
+                  "type": "summary",
+                  "title": {
+                    "ar": "ملخص تجريبي",
+                    "en": "Test summary"
+                  },
+                  "file": "./data/files/second/term1/Discrete%20Structure/summaries/discrete-structure-summary.pdf"
+                },
+                {
+                  "id": "discrete-structure-quiz",
+                  "type": "quiz",
+                  "title": {
+                    "ar": "كويز تجريبي",
+                    "en": "Test quiz"
+                  },
+                  "file": "./data/files/second/term1/Discrete%20Structure/quizzes/discrete-structure-quiz.pdf"
+                },
+                {
+                  "id": "discrete-structure-assignment",
+                  "type": "assignment",
+                  "title": {
+                    "ar": "واجب تجريبي",
+                    "en": "Test assignment"
+                  },
+                  "file": "./data/files/second/term1/Discrete%20Structure/assignments/discrete-structure-assignment.pdf"
+                },
+                {
+                  "id": "discrete-structure-oral",
+                  "type": "oral",
+                  "title": {
+                    "ar": "اختبار شفهي تجريبي",
+                    "en": "Oral practice test"
+                  },
+                  "file": "./data/files/second/term1/Discrete%20Structure/oral/discrete-structure-oral.pdf"
+                },
+                {
+                  "id": "discrete-structure-practical",
+                  "type": "practical",
+                  "title": {
+                    "ar": "اختبار عملي تجريبي",
+                    "en": "Practical practice test"
+                  },
+                  "file": "./data/files/second/term1/Discrete%20Structure/practical/discrete-structure-practical.pdf"
+                },
+                {
+                  "id": "discrete-structure-final-2025",
+                  "type": "exam",
+                  "title": {
+                    "ar": "امتحان نهائي تجريبي 2025",
+                    "en": "Final practice exam 2025"
+                  },
+                  "examYear": "2025",
+                  "examType": "final",
+                  "file": "./data/files/second/term1/Discrete%20Structure/final/discrete-structure-final-2025.pdf"
+                },
+                {
+                  "id": "discrete-structure-final-2024",
+                  "type": "exam",
+                  "title": {
+                    "ar": "امتحان نهائي تجريبي 2024",
+                    "en": "Final practice exam 2024"
+                  },
+                  "examYear": "2024",
+                  "examType": "final",
+                  "file": "./data/files/second/term1/Discrete%20Structure/final/discrete-structure-final-2024.pdf"
+                },
+                {
+                  "id": "discrete-structure-midterm-2025",
+                  "type": "exam",
+                  "title": {
+                    "ar": "اختبار منتصف الفصل التجريبي 2025",
+                    "en": "Midterm practice test 2025"
+                  },
+                  "examYear": "2025",
+                  "examType": "midterm",
+                  "file": "./data/files/second/term1/Discrete%20Structure/midterm/discrete-structure-midterm-2025.pdf"
+                },
+                {
+                  "id": "discrete-structure-midterm-2024",
+                  "type": "exam",
+                  "title": {
+                    "ar": "اختبار منتصف الفصل التجريبي 2024",
+                    "en": "Midterm practice test 2024"
+                  },
+                  "examYear": "2024",
+                  "examType": "midterm",
+                  "file": "./data/files/second/term1/Discrete%20Structure/midterm/discrete-structure-midterm-2024.pdf"
+                }
+              ]
+            },
+            {
+              "id": "oop",
+              "name": {
+                "ar": "OOP"
+              },
+              "resources": [
+                {
+                  "id": "oop-midterm-test",
+                  "type": "exam",
+                  "title": {
+                    "ar": "اختبار منتصف الفصل (تجريبي)",
+                    "en": "Midterm practice test"
+                  },
+                  "examYear": "2025",
+                  "examType": "midterm",
+                  "file": "./data/files/second/term1/OOP/midterm/oop-midterm-test.pdf"
+                },
+                {
+                  "id": "oop-book",
+                  "type": "book",
+                  "title": {
+                    "ar": "كتاب تجريبي",
+                    "en": "Test book"
+                  },
+                  "file": "./data/files/second/term1/OOP/books/oop-book.pdf"
+                },
+                {
+                  "id": "oop-lecture",
+                  "type": "lecture-slide",
+                  "title": {
+                    "ar": "محاضرة تجريبية",
+                    "en": "Test lecture"
+                  },
+                  "file": "./data/files/second/term1/OOP/lectures/oop-lecture.pdf"
+                },
+                {
+                  "id": "oop-summary",
+                  "type": "summary",
+                  "title": {
+                    "ar": "ملخص تجريبي",
+                    "en": "Test summary"
+                  },
+                  "file": "./data/files/second/term1/OOP/summaries/oop-summary.pdf"
+                },
+                {
+                  "id": "oop-quiz",
+                  "type": "quiz",
+                  "title": {
+                    "ar": "كويز تجريبي",
+                    "en": "Test quiz"
+                  },
+                  "file": "./data/files/second/term1/OOP/quizzes/oop-quiz.pdf"
+                },
+                {
+                  "id": "oop-assignment",
+                  "type": "assignment",
+                  "title": {
+                    "ar": "واجب تجريبي",
+                    "en": "Test assignment"
+                  },
+                  "file": "./data/files/second/term1/OOP/assignments/oop-assignment.pdf"
+                },
+                {
+                  "id": "oop-oral",
+                  "type": "oral",
+                  "title": {
+                    "ar": "اختبار شفهي تجريبي",
+                    "en": "Oral practice test"
+                  },
+                  "file": "./data/files/second/term1/OOP/oral/oop-oral.pdf"
+                },
+                {
+                  "id": "oop-practical",
+                  "type": "practical",
+                  "title": {
+                    "ar": "اختبار عملي تجريبي",
+                    "en": "Practical practice test"
+                  },
+                  "file": "./data/files/second/term1/OOP/practical/oop-practical.pdf"
+                },
+                {
+                  "id": "oop-final-2025",
+                  "type": "exam",
+                  "title": {
+                    "ar": "امتحان نهائي تجريبي 2025",
+                    "en": "Final practice exam 2025"
+                  },
+                  "examYear": "2025",
+                  "examType": "final",
+                  "file": "./data/files/second/term1/OOP/final/oop-final-2025.pdf"
+                },
+                {
+                  "id": "oop-final-2024",
+                  "type": "exam",
+                  "title": {
+                    "ar": "امتحان نهائي تجريبي 2024",
+                    "en": "Final practice exam 2024"
+                  },
+                  "examYear": "2024",
+                  "examType": "final",
+                  "file": "./data/files/second/term1/OOP/final/oop-final-2024.pdf"
+                },
+                {
+                  "id": "oop-midterm-2025",
+                  "type": "exam",
+                  "title": {
+                    "ar": "اختبار منتصف الفصل التجريبي 2025",
+                    "en": "Midterm practice test 2025"
+                  },
+                  "examYear": "2025",
+                  "examType": "midterm",
+                  "file": "./data/files/second/term1/OOP/midterm/oop-midterm-2025.pdf"
+                },
+                {
+                  "id": "oop-midterm-2024",
+                  "type": "exam",
+                  "title": {
+                    "ar": "اختبار منتصف الفصل التجريبي 2024",
+                    "en": "Midterm practice test 2024"
+                  },
+                  "examYear": "2024",
+                  "examType": "midterm",
+                  "file": "./data/files/second/term1/OOP/midterm/oop-midterm-2024.pdf"
+                }
+              ]
+            },
+            {
+              "id": "math-3",
+              "name": {
+                "ar": "Math 3"
+              },
+              "resources": [
+                {
+                  "id": "math-3-midterm-test",
+                  "type": "exam",
+                  "title": {
+                    "ar": "اختبار منتصف الفصل (تجريبي)",
+                    "en": "Midterm practice test"
+                  },
+                  "examYear": "2025",
+                  "examType": "midterm",
+                  "file": "./data/files/second/term1/Math%203/midterm/math-3-midterm-test.pdf"
+                },
+                {
+                  "id": "math-3-book",
+                  "type": "book",
+                  "title": {
+                    "ar": "كتاب تجريبي",
+                    "en": "Test book"
+                  },
+                  "file": "./data/files/second/term1/Math%203/books/math-3-book.pdf"
+                },
+                {
+                  "id": "math-3-lecture",
+                  "type": "lecture-slide",
+                  "title": {
+                    "ar": "محاضرة تجريبية",
+                    "en": "Test lecture"
+                  },
+                  "file": "./data/files/second/term1/Math%203/lectures/math-3-lecture.pdf"
+                },
+                {
+                  "id": "math-3-summary",
+                  "type": "summary",
+                  "title": {
+                    "ar": "ملخص تجريبي",
+                    "en": "Test summary"
+                  },
+                  "file": "./data/files/second/term1/Math%203/summaries/math-3-summary.pdf"
+                },
+                {
+                  "id": "math-3-quiz",
+                  "type": "quiz",
+                  "title": {
+                    "ar": "كويز تجريبي",
+                    "en": "Test quiz"
+                  },
+                  "file": "./data/files/second/term1/Math%203/quizzes/math-3-quiz.pdf"
+                },
+                {
+                  "id": "math-3-assignment",
+                  "type": "assignment",
+                  "title": {
+                    "ar": "واجب تجريبي",
+                    "en": "Test assignment"
+                  },
+                  "file": "./data/files/second/term1/Math%203/assignments/math-3-assignment.pdf"
+                },
+                {
+                  "id": "math-3-oral",
+                  "type": "oral",
+                  "title": {
+                    "ar": "اختبار شفهي تجريبي",
+                    "en": "Oral practice test"
+                  },
+                  "file": "./data/files/second/term1/Math%203/oral/math-3-oral.pdf"
+                },
+                {
+                  "id": "math-3-practical",
+                  "type": "practical",
+                  "title": {
+                    "ar": "اختبار عملي تجريبي",
+                    "en": "Practical practice test"
+                  },
+                  "file": "./data/files/second/term1/Math%203/practical/math-3-practical.pdf"
+                },
+                {
+                  "id": "math-3-final-2025",
+                  "type": "exam",
+                  "title": {
+                    "ar": "امتحان نهائي تجريبي 2025",
+                    "en": "Final practice exam 2025"
+                  },
+                  "examYear": "2025",
+                  "examType": "final",
+                  "file": "./data/files/second/term1/Math%203/final/math-3-final-2025.pdf"
+                },
+                {
+                  "id": "math-3-final-2024",
+                  "type": "exam",
+                  "title": {
+                    "ar": "امتحان نهائي تجريبي 2024",
+                    "en": "Final practice exam 2024"
+                  },
+                  "examYear": "2024",
+                  "examType": "final",
+                  "file": "./data/files/second/term1/Math%203/final/math-3-final-2024.pdf"
+                },
+                {
+                  "id": "math-3-midterm-2025",
+                  "type": "exam",
+                  "title": {
+                    "ar": "اختبار منتصف الفصل التجريبي 2025",
+                    "en": "Midterm practice test 2025"
+                  },
+                  "examYear": "2025",
+                  "examType": "midterm",
+                  "file": "./data/files/second/term1/Math%203/midterm/math-3-midterm-2025.pdf"
+                },
+                {
+                  "id": "math-3-midterm-2024",
+                  "type": "exam",
+                  "title": {
+                    "ar": "اختبار منتصف الفصل التجريبي 2024",
+                    "en": "Midterm practice test 2024"
+                  },
+                  "examYear": "2024",
+                  "examType": "midterm",
+                  "file": "./data/files/second/term1/Math%203/midterm/math-3-midterm-2024.pdf"
+                }
+              ]
+            },
+            {
+              "id": "probabilities-and-statistics",
+              "name": {
+                "ar": "Probabilities and Statistics"
+              },
+              "resources": [
+                {
+                  "id": "probabilities-and-statistics-midterm-test",
+                  "type": "exam",
+                  "title": {
+                    "ar": "اختبار منتصف الفصل (تجريبي)",
+                    "en": "Midterm practice test"
+                  },
+                  "examYear": "2025",
+                  "examType": "midterm",
+                  "file": "./data/files/second/term1/Probabilities%20and%20Statistics/midterm/probabilities-and-statistics-midterm-test.pdf"
+                },
+                {
+                  "id": "probabilities-and-statistics-book",
+                  "type": "book",
+                  "title": {
+                    "ar": "كتاب تجريبي",
+                    "en": "Test book"
+                  },
+                  "file": "./data/files/second/term1/Probabilities%20and%20Statistics/books/probabilities-and-statistics-book.pdf"
+                },
+                {
+                  "id": "probabilities-and-statistics-lecture",
+                  "type": "lecture-slide",
+                  "title": {
+                    "ar": "محاضرة تجريبية",
+                    "en": "Test lecture"
+                  },
+                  "file": "./data/files/second/term1/Probabilities%20and%20Statistics/lectures/probabilities-and-statistics-lecture.pdf"
+                },
+                {
+                  "id": "probabilities-and-statistics-summary",
+                  "type": "summary",
+                  "title": {
+                    "ar": "ملخص تجريبي",
+                    "en": "Test summary"
+                  },
+                  "file": "./data/files/second/term1/Probabilities%20and%20Statistics/summaries/probabilities-and-statistics-summary.pdf"
+                },
+                {
+                  "id": "probabilities-and-statistics-quiz",
+                  "type": "quiz",
+                  "title": {
+                    "ar": "كويز تجريبي",
+                    "en": "Test quiz"
+                  },
+                  "file": "./data/files/second/term1/Probabilities%20and%20Statistics/quizzes/probabilities-and-statistics-quiz.pdf"
+                },
+                {
+                  "id": "probabilities-and-statistics-assignment",
+                  "type": "assignment",
+                  "title": {
+                    "ar": "واجب تجريبي",
+                    "en": "Test assignment"
+                  },
+                  "file": "./data/files/second/term1/Probabilities%20and%20Statistics/assignments/probabilities-and-statistics-assignment.pdf"
+                },
+                {
+                  "id": "probabilities-and-statistics-oral",
+                  "type": "oral",
+                  "title": {
+                    "ar": "اختبار شفهي تجريبي",
+                    "en": "Oral practice test"
+                  },
+                  "file": "./data/files/second/term1/Probabilities%20and%20Statistics/oral/probabilities-and-statistics-oral.pdf"
+                },
+                {
+                  "id": "probabilities-and-statistics-practical",
+                  "type": "practical",
+                  "title": {
+                    "ar": "اختبار عملي تجريبي",
+                    "en": "Practical practice test"
+                  },
+                  "file": "./data/files/second/term1/Probabilities%20and%20Statistics/practical/probabilities-and-statistics-practical.pdf"
+                },
+                {
+                  "id": "probabilities-and-statistics-final-2025",
+                  "type": "exam",
+                  "title": {
+                    "ar": "امتحان نهائي تجريبي 2025",
+                    "en": "Final practice exam 2025"
+                  },
+                  "examYear": "2025",
+                  "examType": "final",
+                  "file": "./data/files/second/term1/Probabilities%20and%20Statistics/final/probabilities-and-statistics-final-2025.pdf"
+                },
+                {
+                  "id": "probabilities-and-statistics-final-2024",
+                  "type": "exam",
+                  "title": {
+                    "ar": "امتحان نهائي تجريبي 2024",
+                    "en": "Final practice exam 2024"
+                  },
+                  "examYear": "2024",
+                  "examType": "final",
+                  "file": "./data/files/second/term1/Probabilities%20and%20Statistics/final/probabilities-and-statistics-final-2024.pdf"
+                },
+                {
+                  "id": "probabilities-and-statistics-midterm-2025",
+                  "type": "exam",
+                  "title": {
+                    "ar": "اختبار منتصف الفصل التجريبي 2025",
+                    "en": "Midterm practice test 2025"
+                  },
+                  "examYear": "2025",
+                  "examType": "midterm",
+                  "file": "./data/files/second/term1/Probabilities%20and%20Statistics/midterm/probabilities-and-statistics-midterm-2025.pdf"
+                },
+                {
+                  "id": "probabilities-and-statistics-midterm-2024",
+                  "type": "exam",
+                  "title": {
+                    "ar": "اختبار منتصف الفصل التجريبي 2024",
+                    "en": "Midterm practice test 2024"
+                  },
+                  "examYear": "2024",
+                  "examType": "midterm",
+                  "file": "./data/files/second/term1/Probabilities%20and%20Statistics/midterm/probabilities-and-statistics-midterm-2024.pdf"
+                }
+              ]
+            },
+            {
+              "id": "database-management-system",
+              "name": {
+                "ar": "Database Management System"
+              },
+              "resources": [
+                {
+                  "id": "database-management-system-midterm-test",
+                  "type": "exam",
+                  "title": {
+                    "ar": "اختبار منتصف الفصل (تجريبي)",
+                    "en": "Midterm practice test"
+                  },
+                  "examYear": "2025",
+                  "examType": "midterm",
+                  "file": "./data/files/second/term1/Database%20Management%20System/midterm/database-management-system-midterm-test.pdf"
+                },
+                {
+                  "id": "database-management-system-book",
+                  "type": "book",
+                  "title": {
+                    "ar": "كتاب تجريبي",
+                    "en": "Test book"
+                  },
+                  "file": "./data/files/second/term1/Database%20Management%20System/books/database-management-system-book.pdf"
+                },
+                {
+                  "id": "database-management-system-lecture",
+                  "type": "lecture-slide",
+                  "title": {
+                    "ar": "محاضرة تجريبية",
+                    "en": "Test lecture"
+                  },
+                  "file": "./data/files/second/term1/Database%20Management%20System/lectures/database-management-system-lecture.pdf"
+                },
+                {
+                  "id": "database-management-system-summary",
+                  "type": "summary",
+                  "title": {
+                    "ar": "ملخص تجريبي",
+                    "en": "Test summary"
+                  },
+                  "file": "./data/files/second/term1/Database%20Management%20System/summaries/database-management-system-summary.pdf"
+                },
+                {
+                  "id": "database-management-system-quiz",
+                  "type": "quiz",
+                  "title": {
+                    "ar": "كويز تجريبي",
+                    "en": "Test quiz"
+                  },
+                  "file": "./data/files/second/term1/Database%20Management%20System/quizzes/database-management-system-quiz.pdf"
+                },
+                {
+                  "id": "database-management-system-assignment",
+                  "type": "assignment",
+                  "title": {
+                    "ar": "واجب تجريبي",
+                    "en": "Test assignment"
+                  },
+                  "file": "./data/files/second/term1/Database%20Management%20System/assignments/database-management-system-assignment.pdf"
+                },
+                {
+                  "id": "database-management-system-oral",
+                  "type": "oral",
+                  "title": {
+                    "ar": "اختبار شفهي تجريبي",
+                    "en": "Oral practice test"
+                  },
+                  "file": "./data/files/second/term1/Database%20Management%20System/oral/database-management-system-oral.pdf"
+                },
+                {
+                  "id": "database-management-system-practical",
+                  "type": "practical",
+                  "title": {
+                    "ar": "اختبار عملي تجريبي",
+                    "en": "Practical practice test"
+                  },
+                  "file": "./data/files/second/term1/Database%20Management%20System/practical/database-management-system-practical.pdf"
+                },
+                {
+                  "id": "database-management-system-final-2025",
+                  "type": "exam",
+                  "title": {
+                    "ar": "امتحان نهائي تجريبي 2025",
+                    "en": "Final practice exam 2025"
+                  },
+                  "examYear": "2025",
+                  "examType": "final",
+                  "file": "./data/files/second/term1/Database%20Management%20System/final/database-management-system-final-2025.pdf"
+                },
+                {
+                  "id": "database-management-system-final-2024",
+                  "type": "exam",
+                  "title": {
+                    "ar": "امتحان نهائي تجريبي 2024",
+                    "en": "Final practice exam 2024"
+                  },
+                  "examYear": "2024",
+                  "examType": "final",
+                  "file": "./data/files/second/term1/Database%20Management%20System/final/database-management-system-final-2024.pdf"
+                },
+                {
+                  "id": "database-management-system-midterm-2025",
+                  "type": "exam",
+                  "title": {
+                    "ar": "اختبار منتصف الفصل التجريبي 2025",
+                    "en": "Midterm practice test 2025"
+                  },
+                  "examYear": "2025",
+                  "examType": "midterm",
+                  "file": "./data/files/second/term1/Database%20Management%20System/midterm/database-management-system-midterm-2025.pdf"
+                },
+                {
+                  "id": "database-management-system-midterm-2024",
+                  "type": "exam",
+                  "title": {
+                    "ar": "اختبار منتصف الفصل التجريبي 2024",
+                    "en": "Midterm practice test 2024"
+                  },
+                  "examYear": "2024",
+                  "examType": "midterm",
+                  "file": "./data/files/second/term1/Database%20Management%20System/midterm/database-management-system-midterm-2024.pdf"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "second",
+          "subjects": [
+            {
+              "id": "data-structure",
+              "name": {
+                "ar": "Data Structure"
+              },
+              "resources": [
+                {
+                  "id": "data-structure-midterm-test",
+                  "type": "exam",
+                  "title": {
+                    "ar": "اختبار منتصف الفصل (تجريبي)",
+                    "en": "Midterm practice test"
+                  },
+                  "examYear": "2025",
+                  "examType": "midterm",
+                  "file": "./data/files/second/term2/Data%20Structure/midterm/data-structure-midterm-test.pdf"
+                },
+                {
+                  "id": "data-structure-book",
+                  "type": "book",
+                  "title": {
+                    "ar": "كتاب تجريبي",
+                    "en": "Test book"
+                  },
+                  "file": "./data/files/second/term2/Data%20Structure/books/data-structure-book.pdf"
+                },
+                {
+                  "id": "data-structure-lecture",
+                  "type": "lecture-slide",
+                  "title": {
+                    "ar": "محاضرة تجريبية",
+                    "en": "Test lecture"
+                  },
+                  "file": "./data/files/second/term2/Data%20Structure/lectures/data-structure-lecture.pdf"
+                },
+                {
+                  "id": "data-structure-summary",
+                  "type": "summary",
+                  "title": {
+                    "ar": "ملخص تجريبي",
+                    "en": "Test summary"
+                  },
+                  "file": "./data/files/second/term2/Data%20Structure/summaries/data-structure-summary.pdf"
+                },
+                {
+                  "id": "data-structure-quiz",
+                  "type": "quiz",
+                  "title": {
+                    "ar": "كويز تجريبي",
+                    "en": "Test quiz"
+                  },
+                  "file": "./data/files/second/term2/Data%20Structure/quizzes/data-structure-quiz.pdf"
+                },
+                {
+                  "id": "data-structure-assignment",
+                  "type": "assignment",
+                  "title": {
+                    "ar": "واجب تجريبي",
+                    "en": "Test assignment"
+                  },
+                  "file": "./data/files/second/term2/Data%20Structure/assignments/data-structure-assignment.pdf"
+                },
+                {
+                  "id": "data-structure-oral",
+                  "type": "oral",
+                  "title": {
+                    "ar": "اختبار شفهي تجريبي",
+                    "en": "Oral practice test"
+                  },
+                  "file": "./data/files/second/term2/Data%20Structure/oral/data-structure-oral.pdf"
+                },
+                {
+                  "id": "data-structure-practical",
+                  "type": "practical",
+                  "title": {
+                    "ar": "اختبار عملي تجريبي",
+                    "en": "Practical practice test"
+                  },
+                  "file": "./data/files/second/term2/Data%20Structure/practical/data-structure-practical.pdf"
+                },
+                {
+                  "id": "data-structure-final-2025",
+                  "type": "exam",
+                  "title": {
+                    "ar": "امتحان نهائي تجريبي 2025",
+                    "en": "Final practice exam 2025"
+                  },
+                  "examYear": "2025",
+                  "examType": "final",
+                  "file": "./data/files/second/term2/Data%20Structure/final/data-structure-final-2025.pdf"
+                },
+                {
+                  "id": "data-structure-final-2024",
+                  "type": "exam",
+                  "title": {
+                    "ar": "امتحان نهائي تجريبي 2024",
+                    "en": "Final practice exam 2024"
+                  },
+                  "examYear": "2024",
+                  "examType": "final",
+                  "file": "./data/files/second/term2/Data%20Structure/final/data-structure-final-2024.pdf"
+                },
+                {
+                  "id": "data-structure-midterm-2025",
+                  "type": "exam",
+                  "title": {
+                    "ar": "اختبار منتصف الفصل التجريبي 2025",
+                    "en": "Midterm practice test 2025"
+                  },
+                  "examYear": "2025",
+                  "examType": "midterm",
+                  "file": "./data/files/second/term2/Data%20Structure/midterm/data-structure-midterm-2025.pdf"
+                },
+                {
+                  "id": "data-structure-midterm-2024",
+                  "type": "exam",
+                  "title": {
+                    "ar": "اختبار منتصف الفصل التجريبي 2024",
+                    "en": "Midterm practice test 2024"
+                  },
+                  "examYear": "2024",
+                  "examType": "midterm",
+                  "file": "./data/files/second/term2/Data%20Structure/midterm/data-structure-midterm-2024.pdf"
+                }
+              ]
+            },
+            {
+              "id": "system-analysis-and-design",
+              "name": {
+                "ar": "System Analysis and Design"
+              },
+              "resources": [
+                {
+                  "id": "system-analysis-and-design-midterm-test",
+                  "type": "exam",
+                  "title": {
+                    "ar": "اختبار منتصف الفصل (تجريبي)",
+                    "en": "Midterm practice test"
+                  },
+                  "examYear": "2025",
+                  "examType": "midterm",
+                  "file": "./data/files/second/term2/System%20Analysis%20and%20Design/midterm/system-analysis-and-design-midterm-test.pdf"
+                },
+                {
+                  "id": "system-analysis-and-design-book",
+                  "type": "book",
+                  "title": {
+                    "ar": "كتاب تجريبي",
+                    "en": "Test book"
+                  },
+                  "file": "./data/files/second/term2/System%20Analysis%20and%20Design/books/system-analysis-and-design-book.pdf"
+                },
+                {
+                  "id": "system-analysis-and-design-lecture",
+                  "type": "lecture-slide",
+                  "title": {
+                    "ar": "محاضرة تجريبية",
+                    "en": "Test lecture"
+                  },
+                  "file": "./data/files/second/term2/System%20Analysis%20and%20Design/lectures/system-analysis-and-design-lecture.pdf"
+                },
+                {
+                  "id": "system-analysis-and-design-summary",
+                  "type": "summary",
+                  "title": {
+                    "ar": "ملخص تجريبي",
+                    "en": "Test summary"
+                  },
+                  "file": "./data/files/second/term2/System%20Analysis%20and%20Design/summaries/system-analysis-and-design-summary.pdf"
+                },
+                {
+                  "id": "system-analysis-and-design-quiz",
+                  "type": "quiz",
+                  "title": {
+                    "ar": "كويز تجريبي",
+                    "en": "Test quiz"
+                  },
+                  "file": "./data/files/second/term2/System%20Analysis%20and%20Design/quizzes/system-analysis-and-design-quiz.pdf"
+                },
+                {
+                  "id": "system-analysis-and-design-assignment",
+                  "type": "assignment",
+                  "title": {
+                    "ar": "واجب تجريبي",
+                    "en": "Test assignment"
+                  },
+                  "file": "./data/files/second/term2/System%20Analysis%20and%20Design/assignments/system-analysis-and-design-assignment.pdf"
+                },
+                {
+                  "id": "system-analysis-and-design-oral",
+                  "type": "oral",
+                  "title": {
+                    "ar": "اختبار شفهي تجريبي",
+                    "en": "Oral practice test"
+                  },
+                  "file": "./data/files/second/term2/System%20Analysis%20and%20Design/oral/system-analysis-and-design-oral.pdf"
+                },
+                {
+                  "id": "system-analysis-and-design-practical",
+                  "type": "practical",
+                  "title": {
+                    "ar": "اختبار عملي تجريبي",
+                    "en": "Practical practice test"
+                  },
+                  "file": "./data/files/second/term2/System%20Analysis%20and%20Design/practical/system-analysis-and-design-practical.pdf"
+                },
+                {
+                  "id": "system-analysis-and-design-final-2025",
+                  "type": "exam",
+                  "title": {
+                    "ar": "امتحان نهائي تجريبي 2025",
+                    "en": "Final practice exam 2025"
+                  },
+                  "examYear": "2025",
+                  "examType": "final",
+                  "file": "./data/files/second/term2/System%20Analysis%20and%20Design/final/system-analysis-and-design-final-2025.pdf"
+                },
+                {
+                  "id": "system-analysis-and-design-final-2024",
+                  "type": "exam",
+                  "title": {
+                    "ar": "امتحان نهائي تجريبي 2024",
+                    "en": "Final practice exam 2024"
+                  },
+                  "examYear": "2024",
+                  "examType": "final",
+                  "file": "./data/files/second/term2/System%20Analysis%20and%20Design/final/system-analysis-and-design-final-2024.pdf"
+                },
+                {
+                  "id": "system-analysis-and-design-midterm-2025",
+                  "type": "exam",
+                  "title": {
+                    "ar": "اختبار منتصف الفصل التجريبي 2025",
+                    "en": "Midterm practice test 2025"
+                  },
+                  "examYear": "2025",
+                  "examType": "midterm",
+                  "file": "./data/files/second/term2/System%20Analysis%20and%20Design/midterm/system-analysis-and-design-midterm-2025.pdf"
+                },
+                {
+                  "id": "system-analysis-and-design-midterm-2024",
+                  "type": "exam",
+                  "title": {
+                    "ar": "اختبار منتصف الفصل التجريبي 2024",
+                    "en": "Midterm practice test 2024"
+                  },
+                  "examYear": "2024",
+                  "examType": "midterm",
+                  "file": "./data/files/second/term2/System%20Analysis%20and%20Design/midterm/system-analysis-and-design-midterm-2024.pdf"
+                }
+              ]
+            },
+            {
+              "id": "writing-techniques",
+              "name": {
+                "ar": "Writing Techniques"
+              },
+              "resources": [
+                {
+                  "id": "writing-techniques-midterm-test",
+                  "type": "exam",
+                  "title": {
+                    "ar": "اختبار منتصف الفصل (تجريبي)",
+                    "en": "Midterm practice test"
+                  },
+                  "examYear": "2025",
+                  "examType": "midterm",
+                  "file": "./data/files/second/term2/Writing%20Techniques/midterm/writing-techniques-midterm-test.pdf"
+                },
+                {
+                  "id": "writing-techniques-book",
+                  "type": "book",
+                  "title": {
+                    "ar": "كتاب تجريبي",
+                    "en": "Test book"
+                  },
+                  "file": "./data/files/second/term2/Writing%20Techniques/books/writing-techniques-book.pdf"
+                },
+                {
+                  "id": "writing-techniques-lecture",
+                  "type": "lecture-slide",
+                  "title": {
+                    "ar": "محاضرة تجريبية",
+                    "en": "Test lecture"
+                  },
+                  "file": "./data/files/second/term2/Writing%20Techniques/lectures/writing-techniques-lecture.pdf"
+                },
+                {
+                  "id": "writing-techniques-summary",
+                  "type": "summary",
+                  "title": {
+                    "ar": "ملخص تجريبي",
+                    "en": "Test summary"
+                  },
+                  "file": "./data/files/second/term2/Writing%20Techniques/summaries/writing-techniques-summary.pdf"
+                },
+                {
+                  "id": "writing-techniques-quiz",
+                  "type": "quiz",
+                  "title": {
+                    "ar": "كويز تجريبي",
+                    "en": "Test quiz"
+                  },
+                  "file": "./data/files/second/term2/Writing%20Techniques/quizzes/writing-techniques-quiz.pdf"
+                },
+                {
+                  "id": "writing-techniques-assignment",
+                  "type": "assignment",
+                  "title": {
+                    "ar": "واجب تجريبي",
+                    "en": "Test assignment"
+                  },
+                  "file": "./data/files/second/term2/Writing%20Techniques/assignments/writing-techniques-assignment.pdf"
+                },
+                {
+                  "id": "writing-techniques-oral",
+                  "type": "oral",
+                  "title": {
+                    "ar": "اختبار شفهي تجريبي",
+                    "en": "Oral practice test"
+                  },
+                  "file": "./data/files/second/term2/Writing%20Techniques/oral/writing-techniques-oral.pdf"
+                },
+                {
+                  "id": "writing-techniques-practical",
+                  "type": "practical",
+                  "title": {
+                    "ar": "اختبار عملي تجريبي",
+                    "en": "Practical practice test"
+                  },
+                  "file": "./data/files/second/term2/Writing%20Techniques/practical/writing-techniques-practical.pdf"
+                },
+                {
+                  "id": "writing-techniques-final-2025",
+                  "type": "exam",
+                  "title": {
+                    "ar": "امتحان نهائي تجريبي 2025",
+                    "en": "Final practice exam 2025"
+                  },
+                  "examYear": "2025",
+                  "examType": "final",
+                  "file": "./data/files/second/term2/Writing%20Techniques/final/writing-techniques-final-2025.pdf"
+                },
+                {
+                  "id": "writing-techniques-final-2024",
+                  "type": "exam",
+                  "title": {
+                    "ar": "امتحان نهائي تجريبي 2024",
+                    "en": "Final practice exam 2024"
+                  },
+                  "examYear": "2024",
+                  "examType": "final",
+                  "file": "./data/files/second/term2/Writing%20Techniques/final/writing-techniques-final-2024.pdf"
+                },
+                {
+                  "id": "writing-techniques-midterm-2025",
+                  "type": "exam",
+                  "title": {
+                    "ar": "اختبار منتصف الفصل التجريبي 2025",
+                    "en": "Midterm practice test 2025"
+                  },
+                  "examYear": "2025",
+                  "examType": "midterm",
+                  "file": "./data/files/second/term2/Writing%20Techniques/midterm/writing-techniques-midterm-2025.pdf"
+                },
+                {
+                  "id": "writing-techniques-midterm-2024",
+                  "type": "exam",
+                  "title": {
+                    "ar": "اختبار منتصف الفصل التجريبي 2024",
+                    "en": "Midterm practice test 2024"
+                  },
+                  "examYear": "2024",
+                  "examType": "midterm",
+                  "file": "./data/files/second/term2/Writing%20Techniques/midterm/writing-techniques-midterm-2024.pdf"
+                }
+              ]
+            },
+            {
+              "id": "data-communication",
+              "name": {
+                "ar": "Data Communication"
+              },
+              "resources": [
+                {
+                  "id": "data-communication-midterm-test",
+                  "type": "exam",
+                  "title": {
+                    "ar": "اختبار منتصف الفصل (تجريبي)",
+                    "en": "Midterm practice test"
+                  },
+                  "examYear": "2025",
+                  "examType": "midterm",
+                  "file": "./data/files/second/term2/Data%20Communication/midterm/data-communication-midterm-test.pdf"
+                },
+                {
+                  "id": "data-communication-book",
+                  "type": "book",
+                  "title": {
+                    "ar": "كتاب تجريبي",
+                    "en": "Test book"
+                  },
+                  "file": "./data/files/second/term2/Data%20Communication/books/data-communication-book.pdf"
+                },
+                {
+                  "id": "data-communication-lecture",
+                  "type": "lecture-slide",
+                  "title": {
+                    "ar": "محاضرة تجريبية",
+                    "en": "Test lecture"
+                  },
+                  "file": "./data/files/second/term2/Data%20Communication/lectures/data-communication-lecture.pdf"
+                },
+                {
+                  "id": "data-communication-summary",
+                  "type": "summary",
+                  "title": {
+                    "ar": "ملخص تجريبي",
+                    "en": "Test summary"
+                  },
+                  "file": "./data/files/second/term2/Data%20Communication/summaries/data-communication-summary.pdf"
+                },
+                {
+                  "id": "data-communication-quiz",
+                  "type": "quiz",
+                  "title": {
+                    "ar": "كويز تجريبي",
+                    "en": "Test quiz"
+                  },
+                  "file": "./data/files/second/term2/Data%20Communication/quizzes/data-communication-quiz.pdf"
+                },
+                {
+                  "id": "data-communication-assignment",
+                  "type": "assignment",
+                  "title": {
+                    "ar": "واجب تجريبي",
+                    "en": "Test assignment"
+                  },
+                  "file": "./data/files/second/term2/Data%20Communication/assignments/data-communication-assignment.pdf"
+                },
+                {
+                  "id": "data-communication-oral",
+                  "type": "oral",
+                  "title": {
+                    "ar": "اختبار شفهي تجريبي",
+                    "en": "Oral practice test"
+                  },
+                  "file": "./data/files/second/term2/Data%20Communication/oral/data-communication-oral.pdf"
+                },
+                {
+                  "id": "data-communication-practical",
+                  "type": "practical",
+                  "title": {
+                    "ar": "اختبار عملي تجريبي",
+                    "en": "Practical practice test"
+                  },
+                  "file": "./data/files/second/term2/Data%20Communication/practical/data-communication-practical.pdf"
+                },
+                {
+                  "id": "data-communication-final-2025",
+                  "type": "exam",
+                  "title": {
+                    "ar": "امتحان نهائي تجريبي 2025",
+                    "en": "Final practice exam 2025"
+                  },
+                  "examYear": "2025",
+                  "examType": "final",
+                  "file": "./data/files/second/term2/Data%20Communication/final/data-communication-final-2025.pdf"
+                },
+                {
+                  "id": "data-communication-final-2024",
+                  "type": "exam",
+                  "title": {
+                    "ar": "امتحان نهائي تجريبي 2024",
+                    "en": "Final practice exam 2024"
+                  },
+                  "examYear": "2024",
+                  "examType": "final",
+                  "file": "./data/files/second/term2/Data%20Communication/final/data-communication-final-2024.pdf"
+                },
+                {
+                  "id": "data-communication-midterm-2025",
+                  "type": "exam",
+                  "title": {
+                    "ar": "اختبار منتصف الفصل التجريبي 2025",
+                    "en": "Midterm practice test 2025"
+                  },
+                  "examYear": "2025",
+                  "examType": "midterm",
+                  "file": "./data/files/second/term2/Data%20Communication/midterm/data-communication-midterm-2025.pdf"
+                },
+                {
+                  "id": "data-communication-midterm-2024",
+                  "type": "exam",
+                  "title": {
+                    "ar": "اختبار منتصف الفصل التجريبي 2024",
+                    "en": "Midterm practice test 2024"
+                  },
+                  "examYear": "2024",
+                  "examType": "midterm",
+                  "file": "./data/files/second/term2/Data%20Communication/midterm/data-communication-midterm-2024.pdf"
+                }
+              ]
+            },
+            {
+              "id": "project-management",
+              "name": {
+                "ar": "Project Management"
+              },
+              "resources": [
+                {
+                  "id": "project-management-midterm-test",
+                  "type": "exam",
+                  "title": {
+                    "ar": "اختبار منتصف الفصل (تجريبي)",
+                    "en": "Midterm practice test"
+                  },
+                  "examYear": "2025",
+                  "examType": "midterm",
+                  "file": "./data/files/second/term2/Project%20Management/midterm/project-management-midterm-test.pdf"
+                },
+                {
+                  "id": "project-management-book",
+                  "type": "book",
+                  "title": {
+                    "ar": "كتاب تجريبي",
+                    "en": "Test book"
+                  },
+                  "file": "./data/files/second/term2/Project%20Management/books/project-management-book.pdf"
+                },
+                {
+                  "id": "project-management-lecture",
+                  "type": "lecture-slide",
+                  "title": {
+                    "ar": "محاضرة تجريبية",
+                    "en": "Test lecture"
+                  },
+                  "file": "./data/files/second/term2/Project%20Management/lectures/project-management-lecture.pdf"
+                },
+                {
+                  "id": "project-management-summary",
+                  "type": "summary",
+                  "title": {
+                    "ar": "ملخص تجريبي",
+                    "en": "Test summary"
+                  },
+                  "file": "./data/files/second/term2/Project%20Management/summaries/project-management-summary.pdf"
+                },
+                {
+                  "id": "project-management-quiz",
+                  "type": "quiz",
+                  "title": {
+                    "ar": "كويز تجريبي",
+                    "en": "Test quiz"
+                  },
+                  "file": "./data/files/second/term2/Project%20Management/quizzes/project-management-quiz.pdf"
+                },
+                {
+                  "id": "project-management-assignment",
+                  "type": "assignment",
+                  "title": {
+                    "ar": "واجب تجريبي",
+                    "en": "Test assignment"
+                  },
+                  "file": "./data/files/second/term2/Project%20Management/assignments/project-management-assignment.pdf"
+                },
+                {
+                  "id": "project-management-oral",
+                  "type": "oral",
+                  "title": {
+                    "ar": "اختبار شفهي تجريبي",
+                    "en": "Oral practice test"
+                  },
+                  "file": "./data/files/second/term2/Project%20Management/oral/project-management-oral.pdf"
+                },
+                {
+                  "id": "project-management-practical",
+                  "type": "practical",
+                  "title": {
+                    "ar": "اختبار عملي تجريبي",
+                    "en": "Practical practice test"
+                  },
+                  "file": "./data/files/second/term2/Project%20Management/practical/project-management-practical.pdf"
+                },
+                {
+                  "id": "project-management-final-2025",
+                  "type": "exam",
+                  "title": {
+                    "ar": "امتحان نهائي تجريبي 2025",
+                    "en": "Final practice exam 2025"
+                  },
+                  "examYear": "2025",
+                  "examType": "final",
+                  "file": "./data/files/second/term2/Project%20Management/final/project-management-final-2025.pdf"
+                },
+                {
+                  "id": "project-management-final-2024",
+                  "type": "exam",
+                  "title": {
+                    "ar": "امتحان نهائي تجريبي 2024",
+                    "en": "Final practice exam 2024"
+                  },
+                  "examYear": "2024",
+                  "examType": "final",
+                  "file": "./data/files/second/term2/Project%20Management/final/project-management-final-2024.pdf"
+                },
+                {
+                  "id": "project-management-midterm-2025",
+                  "type": "exam",
+                  "title": {
+                    "ar": "اختبار منتصف الفصل التجريبي 2025",
+                    "en": "Midterm practice test 2025"
+                  },
+                  "examYear": "2025",
+                  "examType": "midterm",
+                  "file": "./data/files/second/term2/Project%20Management/midterm/project-management-midterm-2025.pdf"
+                },
+                {
+                  "id": "project-management-midterm-2024",
+                  "type": "exam",
+                  "title": {
+                    "ar": "اختبار منتصف الفصل التجريبي 2024",
+                    "en": "Midterm practice test 2024"
+                  },
+                  "examYear": "2024",
+                  "examType": "midterm",
+                  "file": "./data/files/second/term2/Project%20Management/midterm/project-management-midterm-2024.pdf"
+                }
+              ]
+            },
+            {
+              "id": "business-management",
+              "name": {
+                "ar": "Business Management"
+              },
+              "resources": [
+                {
+                  "id": "business-management-midterm-test",
+                  "type": "exam",
+                  "title": {
+                    "ar": "اختبار منتصف الفصل (تجريبي)",
+                    "en": "Midterm practice test"
+                  },
+                  "examYear": "2025",
+                  "examType": "midterm",
+                  "file": "./data/files/second/term2/Business%20Management/midterm/business-management-midterm-test.pdf"
+                },
+                {
+                  "id": "business-management-book",
+                  "type": "book",
+                  "title": {
+                    "ar": "كتاب تجريبي",
+                    "en": "Test book"
+                  },
+                  "file": "./data/files/second/term2/Business%20Management/books/business-management-book.pdf"
+                },
+                {
+                  "id": "business-management-lecture",
+                  "type": "lecture-slide",
+                  "title": {
+                    "ar": "محاضرة تجريبية",
+                    "en": "Test lecture"
+                  },
+                  "file": "./data/files/second/term2/Business%20Management/lectures/business-management-lecture.pdf"
+                },
+                {
+                  "id": "business-management-summary",
+                  "type": "summary",
+                  "title": {
+                    "ar": "ملخص تجريبي",
+                    "en": "Test summary"
+                  },
+                  "file": "./data/files/second/term2/Business%20Management/summaries/business-management-summary.pdf"
+                },
+                {
+                  "id": "business-management-quiz",
+                  "type": "quiz",
+                  "title": {
+                    "ar": "كويز تجريبي",
+                    "en": "Test quiz"
+                  },
+                  "file": "./data/files/second/term2/Business%20Management/quizzes/business-management-quiz.pdf"
+                },
+                {
+                  "id": "business-management-assignment",
+                  "type": "assignment",
+                  "title": {
+                    "ar": "واجب تجريبي",
+                    "en": "Test assignment"
+                  },
+                  "file": "./data/files/second/term2/Business%20Management/assignments/business-management-assignment.pdf"
+                },
+                {
+                  "id": "business-management-oral",
+                  "type": "oral",
+                  "title": {
+                    "ar": "اختبار شفهي تجريبي",
+                    "en": "Oral practice test"
+                  },
+                  "file": "./data/files/second/term2/Business%20Management/oral/business-management-oral.pdf"
+                },
+                {
+                  "id": "business-management-practical",
+                  "type": "practical",
+                  "title": {
+                    "ar": "اختبار عملي تجريبي",
+                    "en": "Practical practice test"
+                  },
+                  "file": "./data/files/second/term2/Business%20Management/practical/business-management-practical.pdf"
+                },
+                {
+                  "id": "business-management-final-2025",
+                  "type": "exam",
+                  "title": {
+                    "ar": "امتحان نهائي تجريبي 2025",
+                    "en": "Final practice exam 2025"
+                  },
+                  "examYear": "2025",
+                  "examType": "final",
+                  "file": "./data/files/second/term2/Business%20Management/final/business-management-final-2025.pdf"
+                },
+                {
+                  "id": "business-management-final-2024",
+                  "type": "exam",
+                  "title": {
+                    "ar": "امتحان نهائي تجريبي 2024",
+                    "en": "Final practice exam 2024"
+                  },
+                  "examYear": "2024",
+                  "examType": "final",
+                  "file": "./data/files/second/term2/Business%20Management/final/business-management-final-2024.pdf"
+                },
+                {
+                  "id": "business-management-midterm-2025",
+                  "type": "exam",
+                  "title": {
+                    "ar": "اختبار منتصف الفصل التجريبي 2025",
+                    "en": "Midterm practice test 2025"
+                  },
+                  "examYear": "2025",
+                  "examType": "midterm",
+                  "file": "./data/files/second/term2/Business%20Management/midterm/business-management-midterm-2025.pdf"
+                },
+                {
+                  "id": "business-management-midterm-2024",
+                  "type": "exam",
+                  "title": {
+                    "ar": "اختبار منتصف الفصل التجريبي 2024",
+                    "en": "Midterm practice test 2024"
+                  },
+                  "examYear": "2024",
+                  "examType": "midterm",
+                  "file": "./data/files/second/term2/Business%20Management/midterm/business-management-midterm-2024.pdf"
+                }
+              ]
+            },
+            {
+              "id": "ethics",
+              "name": {
+                "ar": "Ethics"
+              },
+              "resources": [
+                {
+                  "id": "ethics-midterm-test",
+                  "type": "exam",
+                  "title": {
+                    "ar": "اختبار منتصف الفصل (تجريبي)",
+                    "en": "Midterm practice test"
+                  },
+                  "examYear": "2025",
+                  "examType": "midterm",
+                  "file": "./data/files/second/term2/Ethics/midterm/ethics-midterm-test.pdf"
+                },
+                {
+                  "id": "ethics-book",
+                  "type": "book",
+                  "title": {
+                    "ar": "كتاب تجريبي",
+                    "en": "Test book"
+                  },
+                  "file": "./data/files/second/term2/Ethics/books/ethics-book.pdf"
+                },
+                {
+                  "id": "ethics-lecture",
+                  "type": "lecture-slide",
+                  "title": {
+                    "ar": "محاضرة تجريبية",
+                    "en": "Test lecture"
+                  },
+                  "file": "./data/files/second/term2/Ethics/lectures/ethics-lecture.pdf"
+                },
+                {
+                  "id": "ethics-summary",
+                  "type": "summary",
+                  "title": {
+                    "ar": "ملخص تجريبي",
+                    "en": "Test summary"
+                  },
+                  "file": "./data/files/second/term2/Ethics/summaries/ethics-summary.pdf"
+                },
+                {
+                  "id": "ethics-quiz",
+                  "type": "quiz",
+                  "title": {
+                    "ar": "كويز تجريبي",
+                    "en": "Test quiz"
+                  },
+                  "file": "./data/files/second/term2/Ethics/quizzes/ethics-quiz.pdf"
+                },
+                {
+                  "id": "ethics-assignment",
+                  "type": "assignment",
+                  "title": {
+                    "ar": "واجب تجريبي",
+                    "en": "Test assignment"
+                  },
+                  "file": "./data/files/second/term2/Ethics/assignments/ethics-assignment.pdf"
+                },
+                {
+                  "id": "ethics-oral",
+                  "type": "oral",
+                  "title": {
+                    "ar": "اختبار شفهي تجريبي",
+                    "en": "Oral practice test"
+                  },
+                  "file": "./data/files/second/term2/Ethics/oral/ethics-oral.pdf"
+                },
+                {
+                  "id": "ethics-practical",
+                  "type": "practical",
+                  "title": {
+                    "ar": "اختبار عملي تجريبي",
+                    "en": "Practical practice test"
+                  },
+                  "file": "./data/files/second/term2/Ethics/practical/ethics-practical.pdf"
+                },
+                {
+                  "id": "ethics-final-2025",
+                  "type": "exam",
+                  "title": {
+                    "ar": "امتحان نهائي تجريبي 2025",
+                    "en": "Final practice exam 2025"
+                  },
+                  "examYear": "2025",
+                  "examType": "final",
+                  "file": "./data/files/second/term2/Ethics/final/ethics-final-2025.pdf"
+                },
+                {
+                  "id": "ethics-final-2024",
+                  "type": "exam",
+                  "title": {
+                    "ar": "امتحان نهائي تجريبي 2024",
+                    "en": "Final practice exam 2024"
+                  },
+                  "examYear": "2024",
+                  "examType": "final",
+                  "file": "./data/files/second/term2/Ethics/final/ethics-final-2024.pdf"
+                },
+                {
+                  "id": "ethics-midterm-2025",
+                  "type": "exam",
+                  "title": {
+                    "ar": "اختبار منتصف الفصل التجريبي 2025",
+                    "en": "Midterm practice test 2025"
+                  },
+                  "examYear": "2025",
+                  "examType": "midterm",
+                  "file": "./data/files/second/term2/Ethics/midterm/ethics-midterm-2025.pdf"
+                },
+                {
+                  "id": "ethics-midterm-2024",
+                  "type": "exam",
+                  "title": {
+                    "ar": "اختبار منتصف الفصل التجريبي 2024",
+                    "en": "Midterm practice test 2024"
+                  },
+                  "examYear": "2024",
+                  "examType": "midterm",
+                  "file": "./data/files/second/term2/Ethics/midterm/ethics-midterm-2024.pdf"
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "third",
+      "name": {
+        "ar": "الفرقة الثالثة",
+        "en": "Third Year"
+      },
+      "semesters": [
+        {
+          "id": "first",
+          "subjects": []
+        },
+        {
+          "id": "second",
+          "subjects": []
+        }
+      ]
+    },
+    {
+      "id": "fourth",
+      "name": {
+        "ar": "الفرقة الرابعة",
+        "en": "Fourth Year"
+      },
+      "semesters": [
+        {
+          "id": "first",
+          "subjects": []
+        },
+        {
+          "id": "second",
+          "subjects": []
+        }
+      ]
+    }
+  ]
 }

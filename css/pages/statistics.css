@@ -1,0 +1,120 @@
+.metric-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(min(100%, 12rem), 1fr));
+  gap: var(--space-4);
+}
+
+.metric-card {
+  display: grid;
+  gap: var(--space-2);
+  padding: var(--space-4);
+}
+
+.metric-card__label {
+  font-size: var(--font-size-small);
+}
+
+.metric-card__value {
+  color: var(--color-primary);
+  font-size: var(--font-size-title);
+  font-weight: 700;
+}
+
+.score-chart,
+.attempt-list {
+  display: grid;
+  gap: var(--space-3);
+}
+
+.score-chart__row {
+  display: grid;
+  grid-template-columns: minmax(6rem, 1fr) minmax(5rem, 2fr) auto;
+  align-items: center;
+  gap: var(--space-3);
+}
+
+.score-chart__label {
+  overflow: hidden;
+  text-overflow: ellipsis;
+  white-space: nowrap;
+}
+
+.score-chart__track {
+  overflow: hidden;
+  height: 0.75rem;
+  border-radius: 999px;
+  background: var(--color-surface-soft);
+}
+
+.score-chart__fill {
+  height: 100%;
+  border-radius: inherit;
+  background: var(--color-secondary);
+}
+
+.score-chart__value {
+  direction: ltr;
+  font-size: var(--font-size-small);
+  font-variant-numeric: tabular-nums;
+}
+
+.attempt-card {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: var(--space-4);
+  padding: var(--space-4);
+}
+
+.attempt-card__details {
+  display: grid;
+  min-width: 0;
+  gap: var(--space-1);
+}
+
+.attempt-card__title {
+  overflow: hidden;
+  text-overflow: ellipsis;
+  white-space: nowrap;
+}
+
+@media (max-width: 520px) {
+  .score-chart__row {
+    grid-template-columns: minmax(0, 1fr) auto;
+  }
+
+  .score-chart__track {
+    grid-column: 1 / -1;
+    grid-row: 2;
+  }
+
+  .attempt-card {
+    align-items: flex-start;
+    flex-direction: column;
+  }
+}
+
+.metric-card,
+.attempt-card {
+  border-color: var(--color-border);
+  background: rgb(22 38 30 / 48%);
+}
+
+.metric-card.surface,
+.attempt-card.surface {
+  background: rgb(22 38 30 / 48%);
+}
+
+.score-chart__track {
+  background: rgb(16 30 24 / 72%);
+}
+
+.score-chart__fill {
+  background: linear-gradient(90deg, #B88B42, #E9CB8C);
+}
+
+@media (max-width: 640px) {
+  .score-chart__row {
+    grid-template-columns: minmax(0, 1fr) auto;
+  }
+}

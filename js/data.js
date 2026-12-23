@@ -1,4 +1,7 @@
 const UNIVERSITY_INDEX_URL = "./data/universities.json";
+const SUBJECT_FOLDERS_URL = "./data/files/subjects.json";
+const SUBJECT_YEAR_IDS = ["first", "second", "third", "fourth"];
+const SUBJECT_TERM_IDS = ["term1", "term2"];
 
 async function fetchJson(url) {
   const response = await fetch(url);
@@ -121,6 +124,38 @@ function isValidTests(tests) {
   return new Set(tests.map((test) => test.id)).size === tests.length;
 }
 
+function isValidSubjectFolders(subjectFolders) {
+  return (
+    subjectFolders &&
+    typeof subjectFolders === "object" &&
+    !Array.isArray(subjectFolders) &&
+    SUBJECT_YEAR_IDS.every(
+      (yearId) =>
+        subjectFolders[yearId] &&
+        typeof subjectFolders[yearId] === "object" &&
+        !Array.isArray(subjectFolders[yearId]) &&
+        Object.keys(subjectFolders[yearId]).length === SUBJECT_TERM_IDS.length &&
+        SUBJECT_TERM_IDS.every((termId) => {
+          const names = subjectFolders[yearId][termId];
+          return (
+            Array.isArray(names) &&
+            names.every(
+              (name) =>
+                typeof name === "string" &&
+                name.trim() === name &&
+                name.length > 0 &&
+                name !== "." &&
+                name !== ".." &&
+                !/[\\/]/.test(name)
+            ) &&
+            new Set(names).size === names.length
+          );
+        })
+    ) &&
+    Object.keys(subjectFolders).length === SUBJECT_YEAR_IDS.length
+  );
+}
+
 export async function loadUniversities() {
   const index = await fetchJson(UNIVERSITY_INDEX_URL);
   if (
@@ -153,7 +188,10 @@ export async function loadCollegeCatalog(universityId, collegeId) {
     throw new Error(`College ${collegeId} was not found in ${universityId}.`);
   }
 
-  const catalog = await fetchJson(college.catalog);
+  const [catalog, subjectFolders] = await Promise.all([
+    fetchJson(college.catalog),
+    fetchJson(SUBJECT_FOLDERS_URL)
+  ]);
   const validSemesters =
     Array.isArray(catalog.semesters) &&
     catalog.semesters.every(
@@ -195,5 +233,9 @@ export async function loadCollegeCatalog(universityId, collegeId) {
     throw new TypeError(`The catalog for ${collegeId} has an invalid structure.`);
   }
 
-  return catalog;
+  if (!isValidSubjectFolders(subjectFolders)) {
+    throw new TypeError("The subject folder index has an invalid structure.");
+  }
+
+  return { ...catalog, subjectFolders };
 }

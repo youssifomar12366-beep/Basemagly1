@@ -1,0 +1,50 @@
+{
+  "first": {
+    "term1": [
+      "Logic Gates",
+      "IT",
+      "Physics",
+      "Math 1",
+      "سياق اجتماعي",
+      "English 1",
+      "أساسيات برمجة C++",
+      "Math 0"
+    ],
+    "term2": [
+      "IS",
+      "Math 2",
+      "English 2",
+      "برمجة C#",
+      "Electronics",
+      "Computing Economics",
+      "تواصل شخصي"
+    ]
+  },
+  "second": {
+    "term1": [
+      "Web Programming",
+      "Discrete Structure",
+      "OOP",
+      "Math 3",
+      "Probabilities and Statistics",
+      "Database Management System"
+    ],
+    "term2": [
+      "Data Structure",
+      "System Analysis and Design",
+      "Writing Techniques",
+      "Data Communication",
+      "Project Management",
+      "Business Management",
+      "Ethics"
+    ]
+  },
+  "third": {
+    "term1": [],
+    "term2": []
+  },
+  "fourth": {
+    "term1": [],
+    "term2": []
+  }
+}

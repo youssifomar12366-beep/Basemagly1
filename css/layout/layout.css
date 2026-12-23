@@ -1,0 +1,142 @@
+.app-shell {
+  min-height: 100vh;
+  padding: 0;
+}
+
+.app-layout {
+  display: grid;
+  grid-template-columns: 17rem minmax(0, 1fr);
+  min-height: 100vh;
+}
+
+.main-content {
+  min-width: 0;
+  padding: var(--space-6);
+}
+
+.main-content__inner {
+  width: min(100%, var(--content-width));
+  margin-inline: auto;
+}
+
+.page-heading,
+.filter-row {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: var(--space-4);
+}
+
+.page-heading {
+  margin-block-end: var(--space-6);
+}
+
+.page-heading--filters {
+  align-items: flex-start;
+}
+
+.content-stack {
+  display: grid;
+  gap: var(--space-5);
+}
+
+.content-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(min(100%, 16rem), 1fr));
+  gap: var(--space-4);
+}
+
+.content-stack > .section-heading {
+  margin-block-end: calc(var(--space-2) * -1);
+}
+
+.section-heading {
+  display: flex;
+  align-items: baseline;
+  justify-content: space-between;
+  gap: var(--space-3);
+}
+
+.section-heading__title,
+.page-title {
+  font-size: var(--font-size-subtitle);
+}
+
+.section-heading__note {
+  font-size: var(--font-size-small);
+}
+
+@media (max-width: 960px) {
+  .app-layout {
+    grid-template-columns: 1fr;
+  }
+
+  .main-content {
+    padding: var(--space-4);
+  }
+
+  .page-heading--filters {
+    flex-direction: column;
+  }
+}
+
+@media (max-width: 520px) {
+  .page-heading,
+  .filter-row {
+    align-items: stretch;
+    flex-direction: column;
+  }
+}
+
+.app-layout {
+  grid-template-columns: minmax(15rem, 17.5rem) minmax(0, 1fr);
+}
+
+.main-content {
+  padding: clamp(1.15rem, 2.6vw, 2.5rem);
+}
+
+.main-content__inner {
+  display: grid;
+  gap: clamp(1.5rem, 3vw, 2.4rem);
+}
+
+.page-heading,
+.section-heading {
+  align-items: flex-start;
+}
+
+.page-title,
+.section-heading__title {
+  color: var(--color-text);
+  font-weight: 650;
+  letter-spacing: -0.02em;
+}
+
+.section-heading__note {
+  color: var(--color-text-muted);
+}
+
+.content-grid {
+  gap: 1rem;
+}
+
+@media (max-width: 960px) {
+  .app-layout {
+    grid-template-columns: minmax(0, 1fr);
+  }
+
+  .main-content {
+    padding: clamp(1rem, 3vw, 1.6rem);
+  }
+}
+
+@media (max-width: 640px) {
+  .main-content {
+    padding: 0.85rem;
+  }
+
+  .main-content__inner {
+    gap: 1.5rem;
+  }
+}
